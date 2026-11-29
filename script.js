@@ -447,7 +447,7 @@ document.addEventListener('DOMContentLoaded', () => {
         url: 'images/project1/UTIA_1.jpeg',
         fallback: 'images/project1/UTIA_1.jpeg',
         title: 'Multi-Sensor Testbed & Breadboard Wiring Rig',
-        caption: 'Keep your existing caption here.'
+       
     },
     {
         url: 'images/project1/UTIA_2.jpeg',
@@ -465,49 +465,49 @@ document.addEventListener('DOMContentLoaded', () => {
         url: 'images/project1/infrared_1.jpeg',
         fallback: 'images/project1/infrared_1.jpeg',
         title: 'Infrared Sensor Setup',
-        caption: 'Describe what this photo shows.'
+        
     },
     {
         url: 'images/project1/angletilt_1.jpeg',
         fallback: 'images/project1/angletilt_1.jpeg',
         title: 'Angle Tilt Sensor',
-        caption: 'Describe what this photo shows.'
+        
     },
     {
         url: 'images/project1/angle tilt_2.jpeg',
         fallback: 'images/project1/angletilt_2.jpeg',
         title: 'Angle Tilt Sensor Testing',
-        caption: 'Describe what this photo shows.'
+        
     },
     {
         url: 'images/project1/LRSA_1.jpeg',
         fallback: 'images/project1/LRSA_1.jpeg',
         title: 'LRSA Circuit on Breadboard',
-        caption: 'Describe what this photo shows.'
+        
     },
     {
         url: 'images/project1/LSRA_2.jpeg',
         fallback: 'images/project1/LRSA_2.jpeg',
         title: 'LRSA Circuit Testing',
-        caption: 'Describe what this photo shows.'
+       
     },
     {
         url: 'images/project1/magnetuc hallineear_1.jpeg',
         fallback: 'images/project1/magnetic_hall_linear_1.jpeg',
         title: 'Linear Magnetic Hall Sensor',
-        caption: 'Describe what this photo shows.'
+       
     },
     {
         url: 'images/project1/soil moisture.jpeg',
         fallback: 'images/project1/soil_moisture.jpeg',
         title: 'Soil Moisture Sensor',
-        caption: 'Describe what this photo shows.'
+        
     },
     {
         url: 'images/project1/temp_1.jpeg',
         fallback: 'images/project1/temp_1.jpeg',
         title: 'Temperature Sensor',
-        caption: 'Describe what this photo shows.'
+        
     }
     // Your last image goes here: add a comma after the entry above, then copy a block
 ],
@@ -546,23 +546,122 @@ document.addEventListener('DOMContentLoaded', () => {
                 { label: 'MCU Compatibility', value: 'Arduino Uno / ESP32 / Raspberry Pi Pico' }
             ]
         },
-        'aster': {
-            badge: 'PROJECT 02 · ENTERPRISE ANALYTICS',
-            institution: 'Alliance University',
-            title: 'Aster Labs Analytics Platform',
-            tagline: 'High-density operational telemetry dashboard engineered for real-time metric visualization and swift user onboarding.',
-            status: 'Design Prototype',
-            images: [],
-            objective: 'Developing an intuitive operational control center for telemetry pipelines, reducing cognitive load for engineers monitoring distributed services.',
-            overview: 'Aster Labs Analytics delivers rapid data comprehension through visual metric hierarchy, custom charting widgets, and low-latency state synchronizations.',
-            outcomes: [
-                'Designed responsive data visualizations with sub-100ms render speeds for large dataset streaming.',
-                'Created modular UI component systems with high keyboard accessibility and theme flexibility.'
-            ],
-            specifications: [
-                { label: 'Tech Stack', value: 'React, TypeScript, Tailwind CSS, Chart.js' },
-                { label: 'Target Users', value: 'Data Analysts, DevOps, System Administrators' }
-            ]
+        'aster': { 'laptop': {
+    badge: 'PROJECT 02 · LAPTOP HARDWARE & DISASSEMBLY',
+    institution: 'Alliance University · Batch 2030',
+    title: 'Laptop Anatomy: Motherboard, Processor & Cooling System',
+    tagline: 'Hands-on teardown of a laptop: identifying, labelling and understanding the function of each major internal component.',
+    status: 'Disassembled & Labelled',
+    images: [
+        {
+            url: 'images/project2/laptop_motherboard_labelled_v2.jpg',
+            fallback: 'images/project2/laptop_motherboard_labelled_v2.jpg',
+            title: 'Labelled Motherboard Overview',
+            caption: 'Top view of the opened laptop motherboard with 17 key parts numbered and colour-coded by function.'
+        },
+        {
+            url: 'images/project2/laptop_1.jpeg',
+            fallback: 'images/project2/laptop_1.jpeg',
+            title: 'Intel Core i5-520M Processor (Top View)',
+            caption: 'The top of the processor package, showing its two silicon dies and the markings that identify the model.'
+        },
+        {
+            url: 'images/project2/laptop_2.jpeg',
+            fallback: 'images/project2/laptop_2.jpeg',
+            title: 'Processor Pin Grid (Underside)',
+            caption: 'The underside is covered in hundreds of gold-plated pins that make electrical contact with the motherboard socket.'
+        },
+        {
+            url: 'images/project2/laptop_3.jpeg',
+            fallback: 'images/project2/laptop_3.jpeg',
+            title: 'Empty CPU Socket',
+            caption: 'The socket with the processor removed, showing the grid of contact holes and the cam screw that locks the chip in place.'
+        },
+        {
+            url: 'images/project2/laptop_4.jpeg',
+            fallback: 'images/project2/laptop_4.jpeg',
+            title: 'Heatsink and Heat Pipe over the CPU',
+            caption: 'The copper heat pipe and metal clamp that press against the processor to draw heat away from it.'
+        },
+        {
+            url: 'images/project2/laptop_5.jpeg',
+            fallback: 'images/project2/laptop_5.jpeg',
+            title: 'Processor Seated in Its Socket',
+            caption: 'The processor installed on the board after the heatsink was removed, with old thermal paste still visible on its dies.'
+        },
+        {
+            url: 'images/project2/laptop_6.jpeg',
+            fallback: 'images/project2/laptop_6.jpeg',
+            title: 'Complete Motherboard with Cooling Assembly',
+            caption: 'Full board view showing the fan, heat pipes, RAM slots, ports and connectors, with the tools used for disassembly.'
+        },
+        {
+            url: 'images/project2/laptop_7.jpeg',
+            fallback: 'images/project2/laptop_7.jpeg',
+            title: 'Motherboard (Portrait View)',
+            caption: 'Another view of the same board showing the layout of the CPU area, memory slots and input/output ports.'
+        }
+        // Add your other images here: put a comma after the entry above, then copy a block
+    ],
+    objective: 'There was no pre-set problem statement for this project. Our objective was hands-on discovery: to open a real laptop, identify each major component on the motherboard, understand what it does, and see how the parts work together to compute, store data, stay cool and receive power.',
+    sensorsExplained: [
+        {
+            name: 'Processor (Intel Core i5-520M)',
+            badge: 'Central Processing Unit',
+            color: '#E5A93C',
+            explanation: 'The brain of the laptop. This is a dual-core mobile processor that runs at about 2.4 GHz (with a boost mode up to roughly 2.9 GHz) and handles four threads at once. Under its metal-edged package are two silicon dies, one for the processing cores and one for graphics and memory control. It executes every program instruction and generates most of the heat on the board.'
+        },
+        {
+            name: 'CPU Socket (rPGA988)',
+            badge: 'Processor Interface',
+            color: '#38BDF8',
+            explanation: 'A grid of tiny holes into which the processor pins fit. A cam screw and metal clamp lock the chip in place, so it can be replaced without soldering. The socket connects the processor electrically to the rest of the motherboard, carrying power, data and memory signals through hundreds of contact points.'
+        },
+        {
+            name: 'Cooling System (Heat Pipe, Fins & Fan)',
+            badge: 'Heat Removal',
+            color: '#34D399',
+            explanation: 'A copper plate presses on the processor and a heat pipe carries the heat to a stack of thin metal fins. The fan then blows air across the fins and out of the vent. Without this system the processor would overheat within seconds, slow itself down, or shut the laptop off to protect itself.'
+        },
+        {
+            name: 'Memory Slots (DDR3 RAM)',
+            badge: 'Working Memory',
+            color: '#A78BFA',
+            explanation: 'Two SO-DIMM slots (DIMM A and DIMM B) hold DDR3 memory sticks. RAM stores the data and programs the processor is using right now, and it is far faster than a hard drive. It is erased when power is lost, and more RAM lets the laptop keep more programs open smoothly.'
+        },
+        {
+            name: 'Chipset & Storage Connectors',
+            badge: 'Data Traffic Control',
+            color: '#22D3EE',
+            explanation: 'A large support chip next to the drive connectors acts as the traffic controller between the processor and everything else. It manages SATA links for the hard drive and optical drive, USB ports, audio and network connections. The Mini PCIe slots let add-in cards such as Wi-Fi be installed.'
+        },
+        {
+            name: 'Power Delivery & CMOS Battery',
+            badge: 'Voltage Regulation & Backup',
+            color: '#FB923C',
+            explanation: 'Square coils (inductors) and nearby components form the voltage regulators that turn the battery voltage into the smooth, low voltages the processor needs. A small coin-cell CMOS battery keeps the clock and BIOS settings alive when the laptop is off and unplugged. A fault in this area can stop a laptop from starting at all.'
+        },
+        {
+            name: 'Input / Output Ports',
+            badge: 'External Connectivity',
+            color: '#F472B6',
+            explanation: 'The left edge of the board carries audio jacks, USB, Ethernet (LAN), VGA and HDMI sockets. These connect the laptop to headphones, storage devices, networks, projectors and TVs, turning the board from an isolated circuit into a usable computer.'
+        }
+    ],
+    outcomes: [
+        'Learned to identify the major components of a laptop motherboard and explain the role each one plays.',
+        'Understood how heat is generated by the processor and removed through the heat pipe, fins and fan.',
+        'Gained practical skills in safe disassembly, handling a processor and socket, and using precision tools.',
+        'Built a foundation for troubleshooting, upgrading and repairing computer hardware.'
+    ],
+    specifications: [
+        { label: 'Processor', value: 'Intel Core i5-520M (dual-core, about 2.4 GHz)' },
+        { label: 'CPU Socket', value: 'rPGA988 pin grid socket' },
+        { label: 'Memory', value: 'DDR3 SO-DIMM, 2 slots (DIMM A and B)' },
+        { label: 'Cooling', value: 'Copper heat pipe, metal fins and blower fan' },
+        { label: 'Ports', value: 'USB, Ethernet, VGA, HDMI, audio' }
+    ]
+},
         },
         'crest': {
             badge: 'PROJECT 03 · HEALTHTECH ACCESSIBILITY',
