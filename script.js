@@ -546,7 +546,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 { label: 'MCU Compatibility', value: 'Arduino Uno / ESP32 / Raspberry Pi Pico' }
             ]
         },
-        'aster': { 'laptop': {
+         'laptop': {
     badge: 'PROJECT 02 · LAPTOP HARDWARE & DISASSEMBLY',
     institution: 'Alliance University · Batch 2030',
     title: 'Laptop Anatomy: Motherboard, Processor & Cooling System',
