@@ -443,25 +443,74 @@ document.addEventListener('DOMContentLoaded', () => {
             tagline: 'Hands-on hardware study: understanding physical transducer working procedures, pinouts, and signal response.',
             status: 'Calibrated & Benchmarked',
             images: [
-                {
-                    url: 'images/project1/UTIA_1.jpeg',
-                    fallback: 'images/project1/UTIA_1.jpeg',
-                    title: 'Multi-Sensor Testbed & Breadboard Wiring Rig',
-                    caption: 'Overview of the prototype circuit featuring the HC-SR04 ultrasonic transducer, infrared reflectance obstacle module, and capacitive touch sensor.'
-                },
-                {
-                    url: 'images/project1/UTIA_2.jpeg',
-                    fallback: 'images/project1/UTIA_2.jpeg',
-                    title: 'Pinout Interfacing, Power Distribution & Pull-Up Configuration',
-                    caption: 'Detailed jumper routing connecting VCC, GND, Echo/Trig, and output state pins to microcontroller signal buses.'
-                },
-                {
-                    url: 'images/project1/UTIA_3.jpeg',
-                    fallback: 'images/project1/UTIA_3.jpeg',
-                    title: 'Live Signal Verification & Active Proximity Testing',
-                    caption: 'Benchmarking acoustic pulse delays and digital switching thresholds in real-time under laboratory conditions.'
-                }
-            ],
+    {
+        url: 'images/project1/UTIA_1.jpeg',
+        fallback: 'images/project1/UTIA_1.jpeg',
+        title: 'Multi-Sensor Testbed & Breadboard Wiring Rig',
+        caption: 'Keep your existing caption here.'
+    },
+    {
+        url: 'images/project1/UTIA_2.jpeg',
+        fallback: 'images/project1/UTIA_2.jpeg',
+        title: 'Pinout Interfacing, Power Distribution & Pull-Up Configuration',
+        caption: 'Detailed jumper routing connecting VCC, GND, Echo/Trig, and output state pins to microcontroller signal buses.'
+    },
+    {
+        url: 'images/project1/UTIA_3.jpeg',
+        fallback: 'images/project1/UTIA_3.jpeg',
+        title: 'Live Signal Verification & Active Proximity Testing',
+        caption: 'Benchmarking acoustic pulse delays and digital switching thresholds in real-time under laboratory conditions.'
+    },
+    {
+        url: 'images/project1/infrared_1.jpeg',
+        fallback: 'images/project1/infrared_1.jpeg',
+        title: 'Infrared Sensor Setup',
+        caption: 'Describe what this photo shows.'
+    },
+    {
+        url: 'images/project1/angletilt_1.jpeg',
+        fallback: 'images/project1/angletilt_1.jpeg',
+        title: 'Angle Tilt Sensor',
+        caption: 'Describe what this photo shows.'
+    },
+    {
+        url: 'images/project1/angletilt_2.jpeg',
+        fallback: 'images/project1/angletilt_2.jpeg',
+        title: 'Angle Tilt Sensor Testing',
+        caption: 'Describe what this photo shows.'
+    },
+    {
+        url: 'images/project1/LRSA_1.jpeg',
+        fallback: 'images/project1/LRSA_1.jpeg',
+        title: 'LRSA Circuit on Breadboard',
+        caption: 'Describe what this photo shows.'
+    },
+    {
+        url: 'images/project1/LRSA_2.jpeg',
+        fallback: 'images/project1/LRSA_2.jpeg',
+        title: 'LRSA Circuit Testing',
+        caption: 'Describe what this photo shows.'
+    },
+    {
+        url: 'images/project1/magnetic_hall_linear_1.jpeg',
+        fallback: 'images/project1/magnetic_hall_linear_1.jpeg',
+        title: 'Linear Magnetic Hall Sensor',
+        caption: 'Describe what this photo shows.'
+    },
+    {
+        url: 'images/project1/soil_moisture.jpeg',
+        fallback: 'images/project1/soil_moisture.jpeg',
+        title: 'Soil Moisture Sensor',
+        caption: 'Describe what this photo shows.'
+    },
+    {
+        url: 'images/project1/temp_1.jpeg',
+        fallback: 'images/project1/temp_1.jpeg',
+        title: 'Temperature Sensor',
+        caption: 'Describe what this photo shows.'
+    }
+    // Your last image goes here: add a comma after the entry above, then copy a block
+],
             objective: 'There was no pre-existing problem statement or artificial challenge for this project. Our primary objective was hands-on discovery: we wanted to know exactly how real sensors work, observe physical phenomena conversion into electrical signals, and master the complete operating procedure through direct breadboard prototyping.',
             sensorsExplained: [
                 {
