@@ -444,20 +444,20 @@ document.addEventListener('DOMContentLoaded', () => {
             status: 'Calibrated & Benchmarked',
             images: [
                 {
-                    url: '/assets/aistudio/UTIA_1_6d6f5093.jpeg',
-                    fallback: 'public/assets/aistudio/UTIA_1_6d6f5093.jpeg',
+                    url: 'images/project1/UTIA_1.jpeg',
+                    fallback: 'images/project1/UTIA_1.jpeg',
                     title: 'Multi-Sensor Testbed & Breadboard Wiring Rig',
                     caption: 'Overview of the prototype circuit featuring the HC-SR04 ultrasonic transducer, infrared reflectance obstacle module, and capacitive touch sensor.'
                 },
                 {
-                    url: '/assets/aistudio/UTIA_2_906d1381.jpeg',
-                    fallback: 'public/assets/aistudio/UTIA_2_906d1381.jpeg',
+                    url: 'images/project1/UTIA_2.jpeg',
+                    fallback: 'images/project1/UTIA_2.jpeg',
                     title: 'Pinout Interfacing, Power Distribution & Pull-Up Configuration',
                     caption: 'Detailed jumper routing connecting VCC, GND, Echo/Trig, and output state pins to microcontroller signal buses.'
                 },
                 {
-                    url: '/assets/aistudio/UTIA_3_4384cb6d.jpeg',
-                    fallback: 'public/assets/aistudio/UTIA_3_4384cb6d.jpeg',
+                    url: 'images/project1/UTIA_3.jpeg',
+                    fallback: 'images/project1/UTIA_3.jpeg',
                     title: 'Live Signal Verification & Active Proximity Testing',
                     caption: 'Benchmarking acoustic pulse delays and digital switching thresholds in real-time under laboratory conditions.'
                 }
