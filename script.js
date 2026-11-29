@@ -662,7 +662,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { label: 'Ports', value: 'USB, Ethernet, VGA, HDMI, audio' }
     ]
 },
-        },
+        
         'crest': {
             badge: 'PROJECT 03 · HEALTHTECH ACCESSIBILITY',
             institution: 'Alliance University',
