@@ -474,7 +474,7 @@ document.addEventListener('DOMContentLoaded', () => {
         caption: 'Describe what this photo shows.'
     },
     {
-        url: 'images/project1/angletilt_2.jpeg',
+        url: 'images/project1/angle tilt_2.jpeg',
         fallback: 'images/project1/angletilt_2.jpeg',
         title: 'Angle Tilt Sensor Testing',
         caption: 'Describe what this photo shows.'
@@ -486,19 +486,19 @@ document.addEventListener('DOMContentLoaded', () => {
         caption: 'Describe what this photo shows.'
     },
     {
-        url: 'images/project1/LRSA_2.jpeg',
+        url: 'images/project1/LSRA_2.jpeg',
         fallback: 'images/project1/LRSA_2.jpeg',
         title: 'LRSA Circuit Testing',
         caption: 'Describe what this photo shows.'
     },
     {
-        url: 'images/project1/magnetic_hall_linear_1.jpeg',
+        url: 'images/project1/magnetuc hallineear_1.jpeg',
         fallback: 'images/project1/magnetic_hall_linear_1.jpeg',
         title: 'Linear Magnetic Hall Sensor',
         caption: 'Describe what this photo shows.'
     },
     {
-        url: 'images/project1/soil_moisture.jpeg',
+        url: 'images/project1/soil moisture.jpeg',
         fallback: 'images/project1/soil_moisture.jpeg',
         title: 'Soil Moisture Sensor',
         caption: 'Describe what this photo shows.'
