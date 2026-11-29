@@ -2,10 +2,9 @@
 
 Welcome to the source code repository for my personal developer portfolio website! Built to showcase my journey, university projects, and technical growth as an AI & ML student.
 
-🔗 **Live Website:** [https://sasidhar521.github.io/my-portfolio/](https://sasidhar521.github.io/my-portfolio/)
+🔗 **Live Website:** [https://sasidhar521.github.io/my-website/](https://sasidhar521.github.io/my-website/)
 
 ---
-
 ## 🛠️ Built With
 
 * **HTML5** & **Tailwind CSS** (via CDN for fast styling and responsiveness)
