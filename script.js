@@ -1,7 +1,7 @@
 /**
  * ============================================================
  * NELLURU SASIDHAR — DEVFOLIO 3D SCRIPT (ENGINEERING MATRIX SUITE)
- * 
+ *
  * 1. 3D Engineering Geodesic Quantum Core (CAD wireframe lattice)
  * 2. Dual Concentric Engineering Caliper / Gimbal Rings
  * 3. 3D Neural Network / Circuit Lattice with dynamic node drift
@@ -148,7 +148,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // A. CENTRAL 3D ENGINEERING GEODESIC ICOSAHEDRON (CAD Wireframe Lattice)
     // ==========================================================================
     const icoGeo = new THREE.IcosahedronGeometry(3.6, 2);
-    
+
     // Wireframe structure
     const icoWireMat = new THREE.MeshBasicMaterial({
         color: 0xE5A93C,
@@ -443,74 +443,65 @@ document.addEventListener('DOMContentLoaded', () => {
             tagline: 'Hands-on hardware study: understanding physical transducer working procedures, pinouts, and signal response.',
             status: 'Calibrated & Benchmarked',
             images: [
-    {
-        url: 'images/project1/UTIA_1.jpeg',
-        fallback: 'images/project1/UTIA_1.jpeg',
-        title: 'Multi-Sensor Testbed & Breadboard Wiring Rig',
-       
-    },
-    {
-        url: 'images/project1/UTIA_2.jpeg',
-        fallback: 'images/project1/UTIA_2.jpeg',
-        title: 'Pinout Interfacing, Power Distribution & Pull-Up Configuration',
-        caption: 'Detailed jumper routing connecting VCC, GND, Echo/Trig, and output state pins to microcontroller signal buses.'
-    },
-    {
-        url: 'images/project1/UTIA_3.jpeg',
-        fallback: 'images/project1/UTIA_3.jpeg',
-        title: 'Live Signal Verification & Active Proximity Testing',
-        caption: 'Benchmarking acoustic pulse delays and digital switching thresholds in real-time under laboratory conditions.'
-    },
-    {
-        url: 'images/project1/infrared_1.jpeg',
-        fallback: 'images/project1/infrared_1.jpeg',
-        title: 'Infrared Sensor Setup',
-        
-    },
-    {
-        url: 'images/project1/angletilt_1.jpeg',
-        fallback: 'images/project1/angletilt_1.jpeg',
-        title: 'Angle Tilt Sensor',
-        
-    },
-    {
-        url: 'images/project1/angle tilt_2.jpeg',
-        fallback: 'images/project1/angletilt_2.jpeg',
-        title: 'Angle Tilt Sensor Testing',
-        
-    },
-    {
-        url: 'images/project1/LRSA_1.jpeg',
-        fallback: 'images/project1/LRSA_1.jpeg',
-        title: 'LRSA Circuit on Breadboard',
-        
-    },
-    {
-        url: 'images/project1/LSRA_2.jpeg',
-        fallback: 'images/project1/LRSA_2.jpeg',
-        title: 'LRSA Circuit Testing',
-       
-    },
-    {
-        url: 'images/project1/magnetuc hallineear_1.jpeg',
-        fallback: 'images/project1/magnetic_hall_linear_1.jpeg',
-        title: 'Linear Magnetic Hall Sensor',
-       
-    },
-    {
-        url: 'images/project1/soil moisture.jpeg',
-        fallback: 'images/project1/soil_moisture.jpeg',
-        title: 'Soil Moisture Sensor',
-        
-    },
-    {
-        url: 'images/project1/temp_1.jpeg',
-        fallback: 'images/project1/temp_1.jpeg',
-        title: 'Temperature Sensor',
-        
-    }
-    // Your last image goes here: add a comma after the entry above, then copy a block
-],
+                {
+                    url: 'images/project1/UTIA_1.jpeg',
+                    fallback: 'images/project1/UTIA_1.jpeg',
+                    title: 'Multi-Sensor Testbed & Breadboard Wiring Rig'
+                },
+                {
+                    url: 'images/project1/UTIA_2.jpeg',
+                    fallback: 'images/project1/UTIA_2.jpeg',
+                    title: 'Pinout Interfacing, Power Distribution & Pull-Up Configuration',
+                    caption: 'Detailed jumper routing connecting VCC, GND, Echo/Trig, and output state pins to microcontroller signal buses.'
+                },
+                {
+                    url: 'images/project1/UTIA_3.jpeg',
+                    fallback: 'images/project1/UTIA_3.jpeg',
+                    title: 'Live Signal Verification & Active Proximity Testing',
+                    caption: 'Benchmarking acoustic pulse delays and digital switching thresholds in real-time under laboratory conditions.'
+                },
+                {
+                    url: 'images/project1/infrared_1.jpeg',
+                    fallback: 'images/project1/infrared_1.jpeg',
+                    title: 'Infrared Sensor Setup'
+                },
+                {
+                    url: 'images/project1/angletilt_1.jpeg',
+                    fallback: 'images/project1/angletilt_1.jpeg',
+                    title: 'Angle Tilt Sensor'
+                },
+                {
+                    url: 'images/project1/angle tilt_2.jpeg',
+                    fallback: 'images/project1/angletilt_2.jpeg',
+                    title: 'Angle Tilt Sensor Testing'
+                },
+                {
+                    url: 'images/project1/LRSA_1.jpeg',
+                    fallback: 'images/project1/LRSA_1.jpeg',
+                    title: 'LRSA Circuit on Breadboard'
+                },
+                {
+                    url: 'images/project1/LSRA_2.jpeg',
+                    fallback: 'images/project1/LRSA_2.jpeg',
+                    title: 'LRSA Circuit Testing'
+                },
+                {
+                    url: 'images/project1/magnetuc hallineear_1.jpeg',
+                    fallback: 'images/project1/magnetic_hall_linear_1.jpeg',
+                    title: 'Linear Magnetic Hall Sensor'
+                },
+                {
+                    url: 'images/project1/soil moisture.jpeg',
+                    fallback: 'images/project1/soil_moisture.jpeg',
+                    title: 'Soil Moisture Sensor'
+                },
+                {
+                    url: 'images/project1/temp_1.jpeg',
+                    fallback: 'images/project1/temp_1.jpeg',
+                    title: 'Temperature Sensor'
+                }
+                // Your last image goes here: add a comma after the entry above, then copy a block
+            ],
             objective: 'There was no pre-existing problem statement or artificial challenge for this project. Our primary objective was hands-on discovery: we wanted to know exactly how real sensors work, observe physical phenomena conversion into electrical signals, and master the complete operating procedure through direct breadboard prototyping.',
             sensorsExplained: [
                 {
@@ -546,123 +537,241 @@ document.addEventListener('DOMContentLoaded', () => {
                 { label: 'MCU Compatibility', value: 'Arduino Uno / ESP32 / Raspberry Pi Pico' }
             ]
         },
-         'laptop': {
-    badge: 'PROJECT 02 · LAPTOP HARDWARE & DISASSEMBLY',
-    institution: 'Alliance University · Batch 2030',
-    title: 'Laptop Anatomy: Motherboard, Processor & Cooling System',
-    tagline: 'Hands-on teardown of a laptop: identifying, labelling and understanding the function of each major internal component.',
-    status: 'Disassembled & Labelled',
-    images: [
-        {
-            url: 'images/project2/laptop_motherboard_labelled_v2.jpg',
-            fallback: 'images/project2/laptop_motherboard_labelled_v2.jpg',
-            title: 'Labelled Motherboard Overview',
-            caption: 'Top view of the opened laptop motherboard with 17 key parts numbered and colour-coded by function.'
+
+        /* ==================================================================
+           PROJECT 2 HUB: opens a page with 5 items.
+           To finish item 3, 4 or 5: change `ready: false` to `ready: true`,
+           fill in title / desc / image, and add a matching entry (like
+           'laptop' or 'controller' below) using the same id.
+           ================================================================== */
+        'project2': {
+            badge: 'PROJECT 02 · OPENED ELECTRICAL ITEMS',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Teardown Lab: 5 Opened Electrical Items',
+            tagline: 'Five electrical items opened up, photographed, labelled and explained. Pick an item below to see its photos, parts and how it works.',
+            subItems: [
+                {
+                    id: 'laptop',
+                    number: 1,
+                    ready: true,
+                    title: 'Laptop Motherboard',
+                    desc: 'Processor, socket, cooling system, memory slots and ports.',
+                    image: 'images/project2/laptop_motherboard_labelled_v2.jpg',
+                    tag: '8 Photos'
+                },
+                {
+                    id: 'controller',
+                    number: 2,
+                    ready: true,
+                    title: 'Xbox Wireless Controller',
+                    desc: 'Main circuit board, thumbsticks, rumble motors and connectors.',
+                    image: 'images/project2/controller_labelled.png',
+                    tag: '3 Photos'
+                },
+                { id: 'item3', number: 3, ready: false, title: 'Item 3', desc: 'Details coming soon.' },
+                { id: 'item4', number: 4, ready: false, title: 'Item 4', desc: 'Details coming soon.' },
+                { id: 'item5', number: 5, ready: false, title: 'Item 5', desc: 'Details coming soon.' }
+            ]
         },
-        {
-            url: 'images/project2/laptop_1.jpeg',
-            fallback: 'images/project2/laptop_1.jpeg',
-            title: 'Intel Core i5-520M Processor (Top View)',
-            caption: 'The top of the processor package, showing its two silicon dies and the markings that identify the model.'
+
+        'laptop': {
+            badge: 'PROJECT 02 · ITEM 1 · LAPTOP HARDWARE & DISASSEMBLY',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Laptop Anatomy: Motherboard, Processor & Cooling System',
+            tagline: 'Hands-on teardown of a laptop: identifying, labelling and understanding the function of each major internal component.',
+            status: 'Disassembled & Labelled',
+            images: [
+                {
+                    url: 'images/project2/laptop_motherboard_labelled_v2.jpg',
+                    fallback: 'images/project2/laptop_motherboard_labelled_v2.jpg',
+                    title: 'Labelled Motherboard Overview',
+                    caption: 'Top view of the opened laptop motherboard with 17 key parts numbered and colour-coded by function.'
+                },
+                {
+                    url: 'images/project2/laptop_1.jpeg',
+                    fallback: 'images/project2/laptop_1.jpeg',
+                    title: 'Intel Core i5-520M Processor (Top View)',
+                    caption: 'The top of the processor package, showing its two silicon dies and the markings that identify the model.'
+                },
+                {
+                    url: 'images/project2/laptop_2.jpeg',
+                    fallback: 'images/project2/laptop_2.jpeg',
+                    title: 'Processor Pin Grid (Underside)',
+                    caption: 'The underside is covered in hundreds of gold-plated pins that make electrical contact with the motherboard socket.'
+                },
+                {
+                    url: 'images/project2/laptop_3.jpeg',
+                    fallback: 'images/project2/laptop_3.jpeg',
+                    title: 'Empty CPU Socket',
+                    caption: 'The socket with the processor removed, showing the grid of contact holes and the cam screw that locks the chip in place.'
+                },
+                {
+                    url: 'images/project2/laptop_4.jpeg',
+                    fallback: 'images/project2/laptop_4.jpeg',
+                    title: 'Heatsink and Heat Pipe over the CPU',
+                    caption: 'The copper heat pipe and metal clamp that press against the processor to draw heat away from it.'
+                },
+                {
+                    url: 'images/project2/laptop_5.jpeg',
+                    fallback: 'images/project2/laptop_5.jpeg',
+                    title: 'Processor Seated in Its Socket',
+                    caption: 'The processor installed on the board after the heatsink was removed, with old thermal paste still visible on its dies.'
+                },
+                {
+                    url: 'images/project2/laptop_6.jpeg',
+                    fallback: 'images/project2/laptop_6.jpeg',
+                    title: 'Complete Motherboard with Cooling Assembly',
+                    caption: 'Full board view showing the fan, heat pipes, RAM slots, ports and connectors, with the tools used for disassembly.'
+                },
+                {
+                    url: 'images/project2/laptop_7.jpeg',
+                    fallback: 'images/project2/laptop_7.jpeg',
+                    title: 'Motherboard (Portrait View)',
+                    caption: 'Another view of the same board showing the layout of the CPU area, memory slots and input/output ports.'
+                }
+                // Add your other images here: put a comma after the entry above, then copy a block
+            ],
+            objective: 'There was no pre-set problem statement for this project. Our objective was hands-on discovery: to open a real laptop, identify each major component on the motherboard, understand what it does, and see how the parts work together to compute, store data, stay cool and receive power.',
+            sensorsExplained: [
+                {
+                    name: 'Processor (Intel Core i5-520M)',
+                    badge: 'Central Processing Unit',
+                    color: '#E5A93C',
+                    explanation: 'The brain of the laptop. This is a dual-core mobile processor that runs at about 2.4 GHz (with a boost mode up to roughly 2.9 GHz) and handles four threads at once. Under its metal-edged package are two silicon dies, one for the processing cores and one for graphics and memory control. It executes every program instruction and generates most of the heat on the board.'
+                },
+                {
+                    name: 'CPU Socket (rPGA988)',
+                    badge: 'Processor Interface',
+                    color: '#38BDF8',
+                    explanation: 'A grid of tiny holes into which the processor pins fit. A cam screw and metal clamp lock the chip in place, so it can be replaced without soldering. The socket connects the processor electrically to the rest of the motherboard, carrying power, data and memory signals through hundreds of contact points.'
+                },
+                {
+                    name: 'Cooling System (Heat Pipe, Fins & Fan)',
+                    badge: 'Heat Removal',
+                    color: '#34D399',
+                    explanation: 'A copper plate presses on the processor and a heat pipe carries the heat to a stack of thin metal fins. The fan then blows air across the fins and out of the vent. Without this system the processor would overheat within seconds, slow itself down, or shut the laptop off to protect itself.'
+                },
+                {
+                    name: 'Memory Slots (DDR3 RAM)',
+                    badge: 'Working Memory',
+                    color: '#A78BFA',
+                    explanation: 'Two SO-DIMM slots (DIMM A and DIMM B) hold DDR3 memory sticks. RAM stores the data and programs the processor is using right now, and it is far faster than a hard drive. It is erased when power is lost, and more RAM lets the laptop keep more programs open smoothly.'
+                },
+                {
+                    name: 'Chipset & Storage Connectors',
+                    badge: 'Data Traffic Control',
+                    color: '#22D3EE',
+                    explanation: 'A large support chip next to the drive connectors acts as the traffic controller between the processor and everything else. It manages SATA links for the hard drive and optical drive, USB ports, audio and network connections. The Mini PCIe slots let add-in cards such as Wi-Fi be installed.'
+                },
+                {
+                    name: 'Power Delivery & CMOS Battery',
+                    badge: 'Voltage Regulation & Backup',
+                    color: '#FB923C',
+                    explanation: 'Square coils (inductors) and nearby components form the voltage regulators that turn the battery voltage into the smooth, low voltages the processor needs. A small coin-cell CMOS battery keeps the clock and BIOS settings alive when the laptop is off and unplugged. A fault in this area can stop a laptop from starting at all.'
+                },
+                {
+                    name: 'Input / Output Ports',
+                    badge: 'External Connectivity',
+                    color: '#F472B6',
+                    explanation: 'The left edge of the board carries audio jacks, USB, Ethernet (LAN), VGA and HDMI sockets. These connect the laptop to headphones, storage devices, networks, projectors and TVs, turning the board from an isolated circuit into a usable computer.'
+                }
+            ],
+            outcomes: [
+                'Learned to identify the major components of a laptop motherboard and explain the role each one plays.',
+                'Understood how heat is generated by the processor and removed through the heat pipe, fins and fan.',
+                'Gained practical skills in safe disassembly, handling a processor and socket, and using precision tools.',
+                'Built a foundation for troubleshooting, upgrading and repairing computer hardware.'
+            ],
+            specifications: [
+                { label: 'Processor', value: 'Intel Core i5-520M (dual-core, about 2.4 GHz)' },
+                { label: 'CPU Socket', value: 'rPGA988 pin grid socket' },
+                { label: 'Memory', value: 'DDR3 SO-DIMM, 2 slots (DIMM A and B)' },
+                { label: 'Cooling', value: 'Copper heat pipe, metal fins and blower fan' },
+                { label: 'Ports', value: 'USB, Ethernet, VGA, HDMI, audio' }
+            ]
         },
-        {
-            url: 'images/project2/laptop_2.jpeg',
-            fallback: 'images/project2/laptop_2.jpeg',
-            title: 'Processor Pin Grid (Underside)',
-            caption: 'The underside is covered in hundreds of gold-plated pins that make electrical contact with the motherboard socket.'
+
+        'controller': {
+            badge: 'PROJECT 02 · ITEM 2 · GAME CONTROLLER TEARDOWN',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Xbox Wireless Controller: Internal Anatomy',
+            tagline: 'An opened game controller showing the main circuit board, thumbsticks, rumble motors and connectors, with each major part labelled.',
+            status: 'Opened & Labelled',
+            images: [
+                {
+                    url: 'images/project2/controller_labelled.png',
+                    fallback: 'images/project2/controller_labelled.png',
+                    title: 'Labelled Internal View',
+                    caption: 'Top view of the opened controller with its main parts labelled.'
+                },
+                {
+                    url: 'images/project2/controller_top.png',
+                    fallback: 'images/project2/controller_top.png',
+                    title: 'Top View',
+                    caption: 'Flat top-down view of the circuit board with both shells opened.'
+                },
+                {
+                    url: 'images/project2/controller_side.png',
+                    fallback: 'images/project2/controller_side.png',
+                    title: 'Side View',
+                    caption: 'Side profile showing the thickness of the board and how the thumbsticks and triggers sit between the shells.'
+                }
+                // Add more images here: put a comma after the entry above, then copy a block
+            ],
+            objective: 'The aim was to see what is inside a device we use every day: open the controller, identify the main components on its circuit board, and understand how a button press or a thumb movement becomes a signal the console can read.',
+            sensorsExplained: [
+                {
+                    name: 'Main Circuit Board (PCB)',
+                    badge: 'Central Board',
+                    color: '#34D399',
+                    explanation: 'The green board that holds the microcontroller and connects every other part. Thin copper tracks carry power and signals between the chip, the sticks, the buttons, the triggers and the motors.'
+                },
+                {
+                    name: 'Microcontroller',
+                    badge: 'Controller Brain',
+                    color: '#E5A93C',
+                    explanation: 'Reads the state of every button, stick and trigger many times a second, packages the data and sends it wirelessly to the console. It also receives vibration commands from the console and passes them to the motors.'
+                },
+                {
+                    name: 'Thumbsticks',
+                    badge: 'Analog Position Sensing',
+                    color: '#38BDF8',
+                    explanation: 'Each stick moves two small variable resistors (potentiometers), one for left-right and one for up-down. The changing resistance becomes a changing voltage that the microcontroller converts into an exact stick position.'
+                },
+                {
+                    name: 'D-Pad & Button Contacts',
+                    badge: 'Switch Contacts',
+                    color: '#A78BFA',
+                    explanation: 'Pressing a button pushes a rubber pad with a conductive surface onto contacts printed on the board, closing a circuit. The microcontroller detects the closed circuit as a button press.'
+                },
+                {
+                    name: 'Triggers',
+                    badge: 'Analog Pressure Sensing',
+                    color: '#22D3EE',
+                    explanation: 'The triggers measure how far they are pressed, not just on or off. A Hall-effect sensor detects a small magnet moving closer as the trigger travels, giving smooth values for things like acceleration and braking in games.'
+                },
+                {
+                    name: 'Rumble Motors',
+                    badge: 'Vibration Feedback',
+                    color: '#FB923C',
+                    explanation: 'Small motors with off-centre weights spin to shake the controller. The console sends strength commands and the microcontroller drives each motor to produce the vibration you feel.'
+                }
+            ],
+            outcomes: [
+                'Identified the main parts inside a game controller and explained what each one does.',
+                'Understood how analog inputs (sticks and triggers) differ from digital inputs (buttons).',
+                'Saw how one small microcontroller reads many inputs and drives outputs such as vibration.',
+                'Connected the sensor ideas from Project 1 to a real everyday device.'
+            ],
+            specifications: [
+                { label: 'Analog Inputs', value: 'Two thumbsticks and two triggers' },
+                { label: 'Digital Inputs', value: 'D-pad and buttons (rubber-contact switches)' },
+                { label: 'Feedback', value: 'Rumble motors with off-centre weights' },
+                { label: 'Connection', value: 'Wireless link to the console' },
+                { label: 'Power', value: 'Battery contacts in the rear shell' }
+            ]
         },
-        {
-            url: 'images/project2/laptop_3.jpeg',
-            fallback: 'images/project2/laptop_3.jpeg',
-            title: 'Empty CPU Socket',
-            caption: 'The socket with the processor removed, showing the grid of contact holes and the cam screw that locks the chip in place.'
-        },
-        {
-            url: 'images/project2/laptop_4.jpeg',
-            fallback: 'images/project2/laptop_4.jpeg',
-            title: 'Heatsink and Heat Pipe over the CPU',
-            caption: 'The copper heat pipe and metal clamp that press against the processor to draw heat away from it.'
-        },
-        {
-            url: 'images/project2/laptop_5.jpeg',
-            fallback: 'images/project2/laptop_5.jpeg',
-            title: 'Processor Seated in Its Socket',
-            caption: 'The processor installed on the board after the heatsink was removed, with old thermal paste still visible on its dies.'
-        },
-        {
-            url: 'images/project2/laptop_6.jpeg',
-            fallback: 'images/project2/laptop_6.jpeg',
-            title: 'Complete Motherboard with Cooling Assembly',
-            caption: 'Full board view showing the fan, heat pipes, RAM slots, ports and connectors, with the tools used for disassembly.'
-        },
-        {
-            url: 'images/project2/laptop_7.jpeg',
-            fallback: 'images/project2/laptop_7.jpeg',
-            title: 'Motherboard (Portrait View)',
-            caption: 'Another view of the same board showing the layout of the CPU area, memory slots and input/output ports.'
-        }
-        // Add your other images here: put a comma after the entry above, then copy a block
-    ],
-    objective: 'There was no pre-set problem statement for this project. Our objective was hands-on discovery: to open a real laptop, identify each major component on the motherboard, understand what it does, and see how the parts work together to compute, store data, stay cool and receive power.',
-    sensorsExplained: [
-        {
-            name: 'Processor (Intel Core i5-520M)',
-            badge: 'Central Processing Unit',
-            color: '#E5A93C',
-            explanation: 'The brain of the laptop. This is a dual-core mobile processor that runs at about 2.4 GHz (with a boost mode up to roughly 2.9 GHz) and handles four threads at once. Under its metal-edged package are two silicon dies, one for the processing cores and one for graphics and memory control. It executes every program instruction and generates most of the heat on the board.'
-        },
-        {
-            name: 'CPU Socket (rPGA988)',
-            badge: 'Processor Interface',
-            color: '#38BDF8',
-            explanation: 'A grid of tiny holes into which the processor pins fit. A cam screw and metal clamp lock the chip in place, so it can be replaced without soldering. The socket connects the processor electrically to the rest of the motherboard, carrying power, data and memory signals through hundreds of contact points.'
-        },
-        {
-            name: 'Cooling System (Heat Pipe, Fins & Fan)',
-            badge: 'Heat Removal',
-            color: '#34D399',
-            explanation: 'A copper plate presses on the processor and a heat pipe carries the heat to a stack of thin metal fins. The fan then blows air across the fins and out of the vent. Without this system the processor would overheat within seconds, slow itself down, or shut the laptop off to protect itself.'
-        },
-        {
-            name: 'Memory Slots (DDR3 RAM)',
-            badge: 'Working Memory',
-            color: '#A78BFA',
-            explanation: 'Two SO-DIMM slots (DIMM A and DIMM B) hold DDR3 memory sticks. RAM stores the data and programs the processor is using right now, and it is far faster than a hard drive. It is erased when power is lost, and more RAM lets the laptop keep more programs open smoothly.'
-        },
-        {
-            name: 'Chipset & Storage Connectors',
-            badge: 'Data Traffic Control',
-            color: '#22D3EE',
-            explanation: 'A large support chip next to the drive connectors acts as the traffic controller between the processor and everything else. It manages SATA links for the hard drive and optical drive, USB ports, audio and network connections. The Mini PCIe slots let add-in cards such as Wi-Fi be installed.'
-        },
-        {
-            name: 'Power Delivery & CMOS Battery',
-            badge: 'Voltage Regulation & Backup',
-            color: '#FB923C',
-            explanation: 'Square coils (inductors) and nearby components form the voltage regulators that turn the battery voltage into the smooth, low voltages the processor needs. A small coin-cell CMOS battery keeps the clock and BIOS settings alive when the laptop is off and unplugged. A fault in this area can stop a laptop from starting at all.'
-        },
-        {
-            name: 'Input / Output Ports',
-            badge: 'External Connectivity',
-            color: '#F472B6',
-            explanation: 'The left edge of the board carries audio jacks, USB, Ethernet (LAN), VGA and HDMI sockets. These connect the laptop to headphones, storage devices, networks, projectors and TVs, turning the board from an isolated circuit into a usable computer.'
-        }
-    ],
-    outcomes: [
-        'Learned to identify the major components of a laptop motherboard and explain the role each one plays.',
-        'Understood how heat is generated by the processor and removed through the heat pipe, fins and fan.',
-        'Gained practical skills in safe disassembly, handling a processor and socket, and using precision tools.',
-        'Built a foundation for troubleshooting, upgrading and repairing computer hardware.'
-    ],
-    specifications: [
-        { label: 'Processor', value: 'Intel Core i5-520M (dual-core, about 2.4 GHz)' },
-        { label: 'CPU Socket', value: 'rPGA988 pin grid socket' },
-        { label: 'Memory', value: 'DDR3 SO-DIMM, 2 slots (DIMM A and B)' },
-        { label: 'Cooling', value: 'Copper heat pipe, metal fins and blower fan' },
-        { label: 'Ports', value: 'USB, Ethernet, VGA, HDMI, audio' }
-    ]
-},
-        
+
         'crest': {
             badge: 'PROJECT 03 · HEALTHTECH ACCESSIBILITY',
             institution: 'Alliance University',
@@ -737,7 +846,12 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
-    window.openItemDetail = function(id) {
+    /**
+     * Opens the detail modal.
+     *  id       : key in itemDetailsDatabase
+     *  parentId : (optional) hub to return to, e.g. 'project2'
+     */
+    window.openItemDetail = function(id, parentId) {
         const item = itemDetailsDatabase[id];
         if (!item) return;
 
@@ -762,158 +876,238 @@ document.addEventListener('DOMContentLoaded', () => {
             </h2>
         `;
 
-        // Build Body Content
-        let galleryHtml = '';
-        if (item.images && item.images.length > 0) {
-            const firstImg = item.images[0];
-            galleryHtml = `
-                <!-- Interactive High-Resolution Gallery -->
-                <div class="space-y-4 rounded-2xl bg-[#0B0D0E]/80 border border-[#1E2328] p-4 sm:p-5">
-                    <div class="flex items-center justify-between pb-3 border-b border-[#1E2328]">
-                        <div class="flex items-center gap-2">
-                            <span class="w-2.5 h-2.5 rounded-full bg-[#E5A93C] animate-pulse"></span>
-                            <span class="text-xs font-mono uppercase tracking-wider text-slate-300 font-bold">
-                                Project Hardware Gallery (${item.images.length} Photos)
-                            </span>
-                        </div>
-                        <span class="text-[11px] font-mono text-[#E5A93C]">Click thumbnails to switch view</span>
-                    </div>
+        let finalHtml = '';
 
-                    <!-- Main Featured Image -->
-                    <div class="relative rounded-xl overflow-hidden border border-[#1E2328] bg-black/60 aspect-video sm:aspect-[16/9] flex items-center justify-center">
-                        <img id="gallery-main-img" 
-                             src="${firstImg.url}" 
-                             onerror="this.src='${firstImg.fallback}'"
-                             alt="${firstImg.title}" 
-                             class="w-full h-full object-contain sm:object-cover transition-all duration-300">
-                        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent p-4 sm:p-5">
-                            <h4 id="gallery-img-title" class="text-white font-bold text-sm sm:text-base">
-                                ${firstImg.title}
-                            </h4>
-                            <p id="gallery-img-caption" class="text-xs text-slate-300 font-mono mt-1">
-                                ${firstImg.caption}
-                            </p>
-                        </div>
-                    </div>
+        if (item.subItems) {
+            /* ---------- HUB VIEW (Project 2: list of 5 items) ---------- */
+            const readyCount = item.subItems.filter(s => s.ready).length;
 
-                    <!-- Thumbnail Strip -->
-                    <div class="grid grid-cols-3 gap-3 pt-1">
-                        ${item.images.map((img, idx) => `
-                            <button onclick="selectGalleryPhoto(${idx}, '${id}')" 
-                                    id="gallery-thumb-${idx}"
-                                    class="gallery-thumb rounded-lg overflow-hidden border ${idx === 0 ? 'border-[#E5A93C] ring-2 ring-[#E5A93C]/40' : 'border-[#1E2328] opacity-70 hover:opacity-100'} transition-all duration-200 aspect-video relative group bg-black">
-                                <img src="${img.url}" 
-                                     onerror="this.src='${img.fallback}'"
-                                     alt="${img.title}" 
-                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform">
-                                <span class="absolute bottom-1 right-1 bg-black/80 text-[10px] font-mono px-1.5 py-0.5 rounded text-white border border-white/10">
-                                    Photo ${idx + 1}
+            const cardsHtml = item.subItems.map(s => {
+                if (s.ready) {
+                    return `
+                        <button onclick="openItemDetail('${s.id}', '${id}')"
+                                class="text-left p-4 rounded-2xl border border-[#1E2328] bg-[#0B0D0E]/80 hover:border-[#E5A93C]/60 transition-all duration-300 flex flex-col gap-3 group">
+                            <div class="h-36 rounded-xl overflow-hidden border border-[#1E2328] bg-black relative">
+                                <img src="${s.image}"
+                                     onerror="this.style.display='none'"
+                                     alt="${s.title}"
+                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute top-2.5 right-2.5 bg-[#0B0D0E]/85 px-2 py-0.5 rounded text-[10px] font-mono text-[#E5A93C] border border-[#1E2328]">
+                                    ${s.tag || ''}
                                 </span>
-                            </button>
-                        `).join('')}
+                            </div>
+                            <div class="text-xs font-mono text-[#E5A93C] font-bold">ITEM ${s.number}</div>
+                            <h3 class="text-base font-bold text-white group-hover:text-[#E5A93C] transition-colors leading-snug">${s.title}</h3>
+                            <p class="text-xs text-slate-400">${s.desc}</p>
+                            <div class="pt-3 border-t border-[#1E2328] flex items-center justify-between">
+                                <span class="text-[11px] font-mono text-emerald-400 flex items-center gap-1.5">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Labelled
+                                </span>
+                                <span class="text-xs font-mono text-[#E5A93C] group-hover:translate-x-1 transition-transform">Open Details ↗</span>
+                            </div>
+                        </button>
+                    `;
+                }
+                return `
+                    <div class="p-4 rounded-2xl border border-dashed border-[#2a3037] bg-[#0B0D0E]/40 flex flex-col gap-3 opacity-70">
+                        <div class="h-36 rounded-xl border border-dashed border-[#2a3037] flex items-center justify-center text-slate-500 font-mono text-sm">
+                            Coming soon
+                        </div>
+                        <div class="text-xs font-mono text-slate-500 font-bold">ITEM ${s.number}</div>
+                        <h3 class="text-base font-bold text-slate-400 leading-snug">${s.title}</h3>
+                        <p class="text-xs text-slate-500">${s.desc}</p>
+                        <div class="pt-3 border-t border-[#1E2328]">
+                            <span class="text-[11px] font-mono text-slate-500">In progress</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            finalHtml = `
+                <div class="space-y-6">
+                    <p class="text-sm sm:text-base text-slate-300 leading-relaxed font-sans">
+                        ${item.tagline}
+                    </p>
+
+                    <div class="flex items-center gap-2 text-xs font-mono uppercase text-[#E5A93C] font-semibold pb-3 border-b border-[#1E2328]">
+                        <span>${readyCount} of ${item.subItems.length} items completed</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        ${cardsHtml}
+                    </div>
+
+                    <div class="pt-4 border-t border-[#1E2328] flex justify-end">
+                        <button onclick="closeItemDetail()" class="px-5 py-2.5 rounded-lg bg-[#E5A93C] text-black font-mono text-xs font-bold uppercase tracking-wider hover:bg-[#D4982B] transition">
+                            Back to Portfolio
+                        </button>
                     </div>
                 </div>
             `;
-        }
+        } else {
+            /* ---------- NORMAL DETAIL VIEW ---------- */
 
-        // Specific Sensors Breakdown Section
-        let sensorsHtml = '';
-        if (item.sensorsExplained) {
-            sensorsHtml = `
-                <!-- Sensor Working Procedures (2-3 lines each) -->
-                <div class="space-y-4">
-                    <div class="flex items-center gap-2">
-                        <span class="text-xs font-mono uppercase tracking-widest text-[#E5A93C]">Technical Working Procedures</span>
-                    </div>
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                        ${item.sensorsExplained.map(s => `
-                            <div class="p-4 rounded-xl border border-[#1E2328] bg-[#0B0D0E]/90 space-y-2 hover:border-[#E5A93C]/40 transition">
-                                <div class="flex items-center justify-between">
-                                    <span class="text-[10px] font-mono px-2 py-0.5 rounded uppercase font-semibold" style="color: ${s.color}; background: ${s.color}15; border: 1px solid ${s.color}35;">
-                                        ${s.badge}
-                                    </span>
-                                </div>
-                                <h4 class="font-bold text-sm text-white">${s.name}</h4>
-                                <p class="text-xs text-slate-300 leading-relaxed">
-                                    ${s.explanation}
+            // Gallery
+            let galleryHtml = '';
+            if (item.images && item.images.length > 0) {
+                const firstImg = item.images[0];
+                galleryHtml = `
+                    <!-- Interactive High-Resolution Gallery -->
+                    <div class="space-y-4 rounded-2xl bg-[#0B0D0E]/80 border border-[#1E2328] p-4 sm:p-5">
+                        <div class="flex items-center justify-between pb-3 border-b border-[#1E2328]">
+                            <div class="flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-[#E5A93C] animate-pulse"></span>
+                                <span class="text-xs font-mono uppercase tracking-wider text-slate-300 font-bold">
+                                    Project Hardware Gallery (${item.images.length} Photos)
+                                </span>
+                            </div>
+                            <span class="text-[11px] font-mono text-[#E5A93C]">Click thumbnails to switch view</span>
+                        </div>
+
+                        <!-- Main Featured Image -->
+                        <div class="relative rounded-xl overflow-hidden border border-[#1E2328] bg-black/60 aspect-video sm:aspect-[16/9] flex items-center justify-center">
+                            <img id="gallery-main-img"
+                                 src="${firstImg.url}"
+                                 onerror="this.src='${firstImg.fallback}'"
+                                 alt="${firstImg.title}"
+                                 class="w-full h-full object-contain sm:object-cover transition-all duration-300">
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent p-4 sm:p-5">
+                                <h4 id="gallery-img-title" class="text-white font-bold text-sm sm:text-base">
+                                    ${firstImg.title}
+                                </h4>
+                                <p id="gallery-img-caption" class="text-xs text-slate-300 font-mono mt-1">
+                                    ${firstImg.caption || ''}
                                 </p>
                             </div>
-                        `).join('')}
+                        </div>
+
+                        <!-- Thumbnail Strip -->
+                        <div class="grid grid-cols-3 gap-3 pt-1">
+                            ${item.images.map((img, idx) => `
+                                <button onclick="selectGalleryPhoto(${idx}, '${id}')"
+                                        id="gallery-thumb-${idx}"
+                                        class="gallery-thumb rounded-lg overflow-hidden border ${idx === 0 ? 'border-[#E5A93C] ring-2 ring-[#E5A93C]/40' : 'border-[#1E2328] opacity-70 hover:opacity-100'} transition-all duration-200 aspect-video relative group bg-black">
+                                    <img src="${img.url}"
+                                         onerror="this.src='${img.fallback}'"
+                                         alt="${img.title}"
+                                         class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                                    <span class="absolute bottom-1 right-1 bg-black/80 text-[10px] font-mono px-1.5 py-0.5 rounded text-white border border-white/10">
+                                        Photo ${idx + 1}
+                                    </span>
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Working procedures / parts breakdown
+            let sensorsHtml = '';
+            if (item.sensorsExplained) {
+                sensorsHtml = `
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs font-mono uppercase tracking-widest text-[#E5A93C]">Technical Working Procedures</span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            ${item.sensorsExplained.map(s => `
+                                <div class="p-4 rounded-xl border border-[#1E2328] bg-[#0B0D0E]/90 space-y-2 hover:border-[#E5A93C]/40 transition">
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-[10px] font-mono px-2 py-0.5 rounded uppercase font-semibold" style="color: ${s.color}; background: ${s.color}15; border: 1px solid ${s.color}35;">
+                                            ${s.badge}
+                                        </span>
+                                    </div>
+                                    <h4 class="font-bold text-sm text-white">${s.name}</h4>
+                                    <p class="text-xs text-slate-300 leading-relaxed">
+                                        ${s.explanation}
+                                    </p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Objective
+            const objectiveHtml = item.objective ? `
+                <div class="p-5 rounded-xl border border-[#1E2328] bg-[#0B0D0E]/60 space-y-2">
+                    <div class="flex items-center gap-2 text-xs font-mono uppercase text-[#E5A93C] font-semibold">
+                        <span>💡 Project Purpose &amp; Focus</span>
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        ${item.objective}
+                    </p>
+                </div>
+            ` : '';
+
+            // Outcomes
+            let outcomesHtml = '';
+            if (item.outcomes && item.outcomes.length > 0) {
+                outcomesHtml = `
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-2 text-xs font-mono uppercase text-emerald-400 font-semibold">
+                            <span>🎯 Key Outcomes &amp; Engineering Competencies Gained</span>
+                        </div>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-300">
+                            ${item.outcomes.map(out => `
+                                <li class="flex items-start gap-2.5 p-3 rounded-lg bg-[#0B0D0E]/80 border border-[#1E2328]">
+                                    <span class="text-emerald-400 font-bold">✓</span>
+                                    <span>${out}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+                `;
+            }
+
+            // Specifications
+            let specsHtml = '';
+            if (item.specifications && item.specifications.length > 0) {
+                specsHtml = `
+                    <div class="space-y-3 pt-2">
+                        <span class="text-xs font-mono uppercase text-slate-400 font-semibold">Technical Specifications &amp; Parameters</span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono">
+                            ${item.specifications.map(spec => `
+                                <div class="p-3 rounded-lg bg-[#0B0D0E]/70 border border-[#1E2328] flex justify-between items-center">
+                                    <span class="text-slate-400">${spec.label}:</span>
+                                    <span class="text-white font-bold text-right">${spec.value}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Footer buttons: "Back to Project 2" only when opened from the hub
+            const backToHubBtn = parentId ? `
+                <button onclick="openItemDetail('${parentId}')" class="px-5 py-2.5 rounded-lg border border-[#E5A93C]/50 text-[#E5A93C] font-mono text-xs font-bold uppercase tracking-wider hover:bg-[#E5A93C]/10 transition">
+                    ← Back to Project 2
+                </button>
+            ` : '';
+
+            finalHtml = `
+                <div class="space-y-6">
+                    <p class="text-sm sm:text-base text-slate-300 leading-relaxed font-sans">
+                        ${item.tagline}
+                    </p>
+
+                    ${galleryHtml}
+                    ${objectiveHtml}
+                    ${sensorsHtml}
+                    ${outcomesHtml}
+                    ${specsHtml}
+
+                    <div class="pt-4 border-t border-[#1E2328] flex flex-wrap justify-between gap-3">
+                        ${backToHubBtn || '<span></span>'}
+                        <button onclick="closeItemDetail()" class="px-5 py-2.5 rounded-lg bg-[#E5A93C] text-black font-mono text-xs font-bold uppercase tracking-wider hover:bg-[#D4982B] transition">
+                            Back to Portfolio
+                        </button>
                     </div>
                 </div>
             `;
         }
 
-        // Objectives & Honest Engineering Focus (No Challenge)
-        const objectiveHtml = item.objective ? `
-            <div class="p-5 rounded-xl border border-[#1E2328] bg-[#0B0D0E]/60 space-y-2">
-                <div class="flex items-center gap-2 text-xs font-mono uppercase text-[#E5A93C] font-semibold">
-                    <span>💡 Project Purpose &amp; Focus</span>
-                </div>
-                <p class="text-sm text-slate-300 leading-relaxed">
-                    ${item.objective}
-                </p>
-            </div>
-        ` : '';
-
-        // Outcomes
-        let outcomesHtml = '';
-        if (item.outcomes && item.outcomes.length > 0) {
-            outcomesHtml = `
-                <div class="space-y-3">
-                    <div class="flex items-center gap-2 text-xs font-mono uppercase text-emerald-400 font-semibold">
-                        <span>🎯 Key Outcomes &amp; Engineering Competencies Gained</span>
-                    </div>
-                    <ul class="space-y-2 text-xs sm:text-sm text-slate-300">
-                        ${item.outcomes.map(out => `
-                            <li class="flex items-start gap-2.5 p-3 rounded-lg bg-[#0B0D0E]/80 border border-[#1E2328]">
-                                <span class="text-emerald-400 font-bold">✓</span>
-                                <span>${out}</span>
-                            </li>
-                        `).join('')}
-                    </ul>
-                </div>
-            `;
-        }
-
-        // Specifications
-        let specsHtml = '';
-        if (item.specifications && item.specifications.length > 0) {
-            specsHtml = `
-                <div class="space-y-3 pt-2">
-                    <span class="text-xs font-mono uppercase text-slate-400 font-semibold">Technical Specifications &amp; Parameters</span>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono">
-                        ${item.specifications.map(spec => `
-                            <div class="p-3 rounded-lg bg-[#0B0D0E]/70 border border-[#1E2328] flex justify-between items-center">
-                                <span class="text-slate-400">${spec.label}:</span>
-                                <span class="text-white font-bold text-right">${spec.value}</span>
-                            </div>
-                        `).join('')}
-                    </div>
-                </div>
-            `;
-        }
-
-        // Combine into modal
-        bodyContent.innerHTML = `
-            <div class="space-y-6">
-                <p class="text-sm sm:text-base text-slate-300 leading-relaxed font-sans">
-                    ${item.tagline}
-                </p>
-
-                ${galleryHtml}
-                ${objectiveHtml}
-                ${sensorsHtml}
-                ${outcomesHtml}
-                ${specsHtml}
-
-                <div class="pt-4 border-t border-[#1E2328] flex justify-end">
-                    <button onclick="closeItemDetail()" class="px-5 py-2.5 rounded-lg bg-[#E5A93C] text-black font-mono text-xs font-bold uppercase tracking-wider hover:bg-[#D4982B] transition">
-                        Back to Portfolio
-                    </button>
-                </div>
-            </div>
-        `;
+        bodyContent.innerHTML = finalHtml;
 
         // Reveal modal with animation
         modal.classList.remove('opacity-0', 'pointer-events-none');
@@ -922,6 +1116,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (container) {
             container.classList.remove('scale-95');
             container.classList.add('scale-100');
+            container.scrollTop = 0; // always start at the top when switching pages
         }
         document.body.style.overflow = 'hidden';
     };
@@ -961,7 +1156,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         if (titleEl) titleEl.textContent = imgData.title;
-        if (captionEl) captionEl.textContent = imgData.caption;
+        if (captionEl) captionEl.textContent = imgData.caption || '';
 
         // Update active thumbnail borders
         document.querySelectorAll('.gallery-thumb').forEach((thumb, idx) => {
@@ -989,32 +1184,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
- 
     console.log('⚡ Engineering 3D Matrix & Neural Lattice Engine Active with Dedicated Modal System.');
 
 });
-// IN YOUR GITHUB REPO (script.js, around line 445 inside itemDetailsDatabase['sensors'])
-// ❌ OLD:
-// url: '/assets/aistudio/UTIA_1_6d6f5093.jpeg', fallback: 'public/assets/aistudio/UTIA_1_6d6f5093.jpeg'
-
-// ✅ NEW:
-images: [
-    {
-        url: './UTIA_1.jpeg',
-        fallback: 'UTIA_1.jpeg',
-        title: 'Multi-Sensor Testbed & Breadboard Wiring Rig',
-        caption: 'Overview of the prototype circuit featuring the HC-SR04 ultrasonic transducer, infrared reflectance obstacle module, and capacitive touch sensor.'
-    },
-    {
-        url: './UTIA_2.jpeg',
-        fallback: 'UTIA_2.jpeg',
-        title: 'Pinout Interfacing, Power Distribution & Pull-Up Configuration',
-        caption: 'Detailed jumper routing connecting VCC, GND, Echo/Trig, and output state pins to microcontroller signal buses.'
-    },
-    {
-        url: './UTIA_3.jpeg',
-        fallback: 'UTIA_3.jpeg',
-        title: 'Live Signal Verification & Active Proximity Testing',
-        caption: 'Benchmarking acoustic pulse delays and digital switching thresholds in real-time under laboratory conditions.'
-    }
-]
