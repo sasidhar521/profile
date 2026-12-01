@@ -229,3 +229,20 @@ body::after {
 ::-webkit-scrollbar-thumb:hover {
     background: #E5A93C;
 }
+/* Popup overlay: start below the navbar */
+.modal {
+  position: fixed;
+  inset: 0;
+  padding-top: 90px;          /* a little more than your navbar height */
+  overflow-y: auto;           /* lets the whole popup scroll if it's tall */
+  z-index: 1000;
+}
+
+/* Popup box: never taller than the visible area */
+.modal-content {
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
+  margin: 0 auto;
+}
+.navbar { z-index: 100; }     /* your navbar class or header tag */
+.modal  { z-index: 1000; }    /* must be higher than the navbar */
