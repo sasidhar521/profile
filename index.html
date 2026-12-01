@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <!-- ======================================================== -->
     <!-- 📌 CHANGE 1: BROWSER TAB TITLE & META TAGS              -->
     <!-- Edit your name and page title here                      -->
     <!-- ======================================================== -->
     <title>Nelluru Sasidhar — DevFolio 3D</title>
     <meta name="description" content="Portfolio of Nelluru Sasidhar - AI & ML Student at Alliance University, building in public with 3D graphics and modern web tech.">
-    
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -40,7 +40,7 @@
             }
         }
     </script>
-    
+
     <!-- ======================================================== -->
     <!-- 📌 CHANGE 3: GOOGLE FONTS IMPORT                        -->
     <!-- To change font: visit fonts.google.com and swap links    -->
@@ -48,7 +48,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
-    
+
     <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
 
@@ -61,9 +61,10 @@
 
     <!-- ======================================================== -->
     <!-- INTERACTIVE 1: MAGNETIC CURSOR (Tracks mouse smoothly)   -->
+    <!-- z-[70] keeps the cursor above the popup (z-[60])         -->
     <!-- ======================================================== -->
-    <div id="cursor-dot" class="fixed top-0 left-0 w-2 h-2 rounded-full bg-[#E5A93C] pointer-events-none z-50 transition-transform duration-75 ease-out"></div>
-    <div id="cursor-ring" class="fixed top-0 left-0 w-9 h-9 rounded-full border border-white/40 pointer-events-none z-50 transition-all duration-200 ease-out"></div>
+    <div id="cursor-dot" class="fixed top-0 left-0 w-2 h-2 rounded-full bg-[#E5A93C] pointer-events-none z-[70] transition-transform duration-75 ease-out"></div>
+    <div id="cursor-ring" class="fixed top-0 left-0 w-9 h-9 rounded-full border border-white/40 pointer-events-none z-[70] transition-all duration-200 ease-out"></div>
 
     <!-- ======================================================== -->
     <!-- INTERACTIVE 2: 3D WEBGL BACKGROUND CANVAS                -->
@@ -136,7 +137,7 @@
         <!-- ======================================================== -->
         <section class="max-w-7xl mx-auto px-6 py-16 md:py-28 relative overflow-hidden bg-grid-pattern">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-                
+
                 <!-- Left Intro Content -->
                 <div class="lg:col-span-7 space-y-6 animate-on-load">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#121518]/90 border border-[#1E2328] text-xs font-mono text-[#E5A93C]">
@@ -244,15 +245,13 @@
 
             <!-- Compact Grid (Teaser Cards) -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="directory-grid">
-                
+
                 <!-- CARD 1: SENSORS PROJECT (With Photo Thumbnail) -->
                 <div class="directory-item project p-5 rounded-2xl border border-[#1E2328] bg-[#121518]/70 hover:border-[#E5A93C]/50 transition-all duration-300 interactive-card flex flex-col justify-between group cursor-pointer" onclick="openItemDetail('sensors')">
                     <div class="space-y-3">
                         <div class="h-36 rounded-xl overflow-hidden border border-[#1E2328] relative bg-[#0B0D0E]">
                             <img src="images/project1/UTIA_1.jpeg"
-     alt="Sensors Circuit"
-     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                 alt="Sensors Circuit" 
+                                 alt="Sensors Circuit"
                                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-2.5 right-2.5 bg-[#0B0D0E]/85 backdrop-blur-md px-2 py-0.5 rounded text-[10px] font-mono text-[#E5A93C] border border-[#1E2328]">
                                 Hardware · 11 Photos
@@ -280,37 +279,38 @@
                     </div>
                 </div>
 
-                <!-- CARD 2: LAPTOP HARDWARE PROJECT -->
-<div class="directory-item project p-5 rounded-2xl border border-[#1E2328] bg-[#121518]/70 hover:border-[#E5A93C]/50 transition-all duration-300 interactive-card flex flex-col justify-between group cursor-pointer" onclick="openItemDetail('laptop')">
-    <div class="space-y-3">
-        <div class="h-36 rounded-xl overflow-hidden border border-[#1E2328] relative bg-[#0B0D0E]">
-            <img src="images/project2/laptop_motherboard_labelled_v2.jpg"
-                 alt="Laptop processor"
-                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-            <span class="absolute top-2.5 right-2.5 bg-[#0B0D0E]/85 backdrop-blur-md px-2 py-0.5 rounded text-[10px] font-mono text-[#E5A93C] border border-[#1E2328]">
-                Hardware · 12 Photos
-            </span>
-        </div>
-        <div class="flex items-center justify-between text-xs font-mono text-slate-400">
-            <span class="text-[#E5A93C] font-bold">PROJECT 02</span>
-            <span>Computer Hardware</span>
-        </div>
-        <h3 class="text-lg font-bold text-white group-hover:text-[#E5A93C] transition-colors leading-snug">
-            Laptop Anatomy: Motherboard, Processor &amp; Cooling
-        </h3>
-        <p class="text-xs text-slate-400 line-clamp-2">
-            Hands-on teardown and labelling of a laptop motherboard: processor, socket, cooling system, memory slots and ports.
-        </p>
-    </div>
-    <div class="pt-4 border-t border-[#1E2328] mt-4 flex items-center justify-between">
-        <span class="text-[11px] font-mono text-emerald-400 flex items-center gap-1.5">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Labelled
-        </span>
-        <span class="text-xs font-mono text-[#E5A93C] group-hover:translate-x-1 transition-transform flex items-center gap-1">
-            Open Details ↗
-        </span>
-    </div>
-</div>
+                <!-- CARD 2: PROJECT 2 — OPENED ELECTRICAL ITEMS (opens a page with 5 items) -->
+                <div class="directory-item project p-5 rounded-2xl border border-[#1E2328] bg-[#121518]/70 hover:border-[#E5A93C]/50 transition-all duration-300 interactive-card flex flex-col justify-between group cursor-pointer" onclick="openItemDetail('project2')">
+                    <div class="space-y-3">
+                        <div class="h-36 rounded-xl overflow-hidden border border-[#1E2328] relative bg-[#0B0D0E]">
+                            <img src="images/project2/laptop_motherboard_labelled_v2.jpg"
+                                 alt="Opened laptop motherboard"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-2.5 right-2.5 bg-[#0B0D0E]/85 backdrop-blur-md px-2 py-0.5 rounded text-[10px] font-mono text-[#E5A93C] border border-[#1E2328]">
+                                Hardware · 5 Items
+                            </span>
+                        </div>
+                        <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+                            <span class="text-[#E5A93C] font-bold">PROJECT 02</span>
+                            <span>Computer Hardware</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white group-hover:text-[#E5A93C] transition-colors leading-snug">
+                            Teardown Lab: Laptop, Xbox Controller &amp; More
+                        </h3>
+                        <p class="text-xs text-slate-400 line-clamp-2">
+                            Five electrical items opened and labelled, starting with a laptop motherboard and a game controller. Open the project to see each item.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-[#1E2328] mt-4 flex items-center justify-between">
+                        <span class="text-[11px] font-mono text-emerald-400 flex items-center gap-1.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Labelled
+                        </span>
+                        <span class="text-xs font-mono text-[#E5A93C] group-hover:translate-x-1 transition-transform flex items-center gap-1">
+                            Open Details ↗
+                        </span>
+                    </div>
+                </div>
+
                 <!-- CARD 3: CREST HEALTH -->
                 <div class="directory-item project p-5 rounded-2xl border border-[#1E2328] bg-[#121518]/70 hover:border-[#E5A93C]/50 transition-all duration-300 interactive-card flex flex-col justify-between group cursor-pointer" onclick="openItemDetail('crest')">
                     <div class="space-y-3">
@@ -441,29 +441,6 @@
         </section>
 
         <!-- ======================================================== -->
-        <!-- DEDICATED FULL-SCREEN DETAIL MODAL                       -->
-        <!-- Opens with smooth backdrop blur when any card is clicked -->
-        <!-- ======================================================== -->
-        <div id="detail-modal" class="fixed inset-0 z-50 bg-[#0B0D0E]/85 backdrop-blur-xl flex items-center justify-center p-4 sm:p-6 opacity-0 pointer-events-none transition-all duration-300">
-            <div id="modal-container" class="bg-[#121518] border border-[#1E2328] rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative transform scale-95 transition-transform duration-300 flex flex-col">
-                <!-- Modal Top Bar -->
-                <div class="p-5 sm:p-6 border-b border-[#1E2328] flex items-center justify-between sticky top-0 bg-[#121518]/95 backdrop-blur-md z-20">
-                    <div id="modal-header-meta">
-                        <!-- Populated by JS -->
-                    </div>
-                    <button onclick="closeItemDetail()" class="p-2 text-slate-400 hover:text-white hover:bg-slate-800 rounded-lg transition-colors font-mono text-sm flex items-center gap-1.5" title="Close (Esc)">
-                        <span>✕ Close</span>
-                    </button>
-                </div>
-
-                <!-- Modal Body Content -->
-                <div id="modal-body-content" class="p-6 sm:p-8 space-y-6">
-                    <!-- Populated dynamically by openItemDetail() in script.js -->
-                </div>
-            </div>
-        </div>
-
-        <!-- ======================================================== -->
         <!-- ABOUT & ROADMAP SECTION                                  -->
         <!-- ======================================================== -->
         <section id="about" class="max-w-7xl mx-auto px-6 py-20 border-t border-[#1E2328]/50">
@@ -472,7 +449,7 @@
                     <span class="text-xs font-mono uppercase tracking-widest text-[#E5A93C]">Background</span>
                     <!-- ✏️ EDIT TEXT: About Section Heading -->
                     <h2 class="text-3xl sm:text-5xl font-black text-white leading-tight">University first. <br><span class="text-[#E5A93C]">Everything ahead.</span></h2>
-                    
+
                     <!-- ✏️ EDIT TEXT: Your Personal Story & Goals -->
                     <div class="text-slate-400 space-y-4 leading-relaxed text-sm">
                         <p>
@@ -607,13 +584,36 @@
         </section>
     </main>
 
+    <!-- ======================================================== -->
+    <!-- DEDICATED FULL-SCREEN DETAIL MODAL                       -->
+    <!-- Placed OUTSIDE <main> and at z-[60] so it opens ABOVE    -->
+    <!-- the fixed navbar (z-50) and nothing is hidden.           -->
+    <!-- ======================================================== -->
+    <div id="detail-modal" class="fixed inset-0 z-[60] bg-[#0B0D0E]/85 backdrop-blur-xl flex items-center justify-center p-4 sm:p-6 opacity-0 pointer-events-none transition-all duration-300">
+        <div id="modal-container" class="bg-[#121518] border border-[#1E2328] rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative transform scale-95 transition-transform duration-300 flex flex-col">
+            <!-- Modal Top Bar -->
+            <div class="p-5 sm:p-6 border-b border-[#1E2328] flex items-center justify-between sticky top-0 bg-[#121518]/95 backdrop-blur-md z-20">
+                <div id="modal-header-meta">
+                    <!-- Populated by JS -->
+                </div>
+                <button onclick="closeItemDetail()" class="p-2 text-slate-400 hover:text-white hover:bg-slate-800 rounded-lg transition-colors font-mono text-sm flex items-center gap-1.5" title="Close (Esc)">
+                    <span>✕ Close</span>
+                </button>
+            </div>
+
+            <!-- Modal Body Content -->
+            <div id="modal-body-content" class="p-6 sm:p-8 space-y-6">
+                <!-- Populated dynamically by openItemDetail() in script.js -->
+            </div>
+        </div>
+    </div>
+
     <!-- FOOTER -->
     <footer class="border-t border-[#1E2328] py-8 text-center text-xs font-mono text-slate-500 relative z-10 bg-[#0B0D0E]/80 backdrop-blur-sm">
         <p>© 2026 Nelluru Sasidhar. All rights reserved.</p>
     </footer>
 
     <!-- External Script -->
-       <!-- External Script -->
     <script src="script.js"></script>
 </body>
 </html>
