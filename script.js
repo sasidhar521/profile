@@ -568,8 +568,24 @@ document.addEventListener('DOMContentLoaded', () => {
                     image: 'images/project2/controller_labelled.png',
                     tag: '3 Photos'
                 },
-                { id: 'item3', number: 3, ready: false, title: 'Item 3', desc: 'Details coming soon.' },
-                { id: 'item4', number: 4, ready: false, title: 'Item 4', desc: 'Details coming soon.' },
+                {
+                    id: 'speaker',
+                    number: 3,
+                    ready: true,
+                    title: 'Desktop Speaker',
+                    desc: 'Cone, voice coil, magnet and amplifier board.',
+                    image: 'images/project2/speaker_labelled.png',
+                    tag: '3 Photos'
+                },
+                {
+                    id: 'keyboard',
+                    number: 4,
+                    ready: true,
+                    title: 'Computer Keyboard',
+                    desc: 'Keycaps, rubber domes, membrane layers and controller board.',
+                    image: 'images/project2/keyboard_labelled.png',
+                    tag: '3 Photos'
+                },
                 { id: 'item5', number: 5, ready: false, title: 'Item 5', desc: 'Details coming soon.' }
             ]
         },
@@ -769,6 +785,166 @@ document.addEventListener('DOMContentLoaded', () => {
                 { label: 'Feedback', value: 'Rumble motors with off-centre weights' },
                 { label: 'Connection', value: 'Wireless link to the console' },
                 { label: 'Power', value: 'Battery contacts in the rear shell' }
+            ]
+        },
+
+        'speaker': {
+            badge: 'PROJECT 02 · ITEM 3 · SPEAKER TEARDOWN',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Desktop Speaker: Internal Anatomy',
+            tagline: 'An opened desktop speaker showing the cone driver, magnet, voice coil and amplifier board, with each major part labelled.',
+            status: 'Opened & Labelled',
+            images: [
+                {
+                    url: 'images/project2/speaker_labelled.png',
+                    fallback: 'images/project2/speaker_labelled.png',
+                    title: 'Labelled Internal View',
+                    caption: 'Top view of the opened speaker with its main parts labelled.'
+                },
+                {
+                    url: 'images/project2/speaker_top.png',
+                    fallback: 'images/project2/speaker_top.png',
+                    title: 'Top View',
+                    caption: 'Flat top-down view of the driver, magnet, amplifier board and wiring.'
+                },
+                {
+                    url: 'images/project2/speaker_side.png',
+                    fallback: 'images/project2/speaker_side.png',
+                    title: 'Side View',
+                    caption: 'Side profile showing the depth of the cone and the magnet behind it.'
+                }
+                // Add more images here: put a comma after the entry above, then copy a block
+            ],
+            objective: 'The aim was to find out how a speaker turns an electrical signal into sound: open one up, identify the driver, magnet and amplifier board, and understand how each part helps move the air.',
+            sensorsExplained: [
+                {
+                    name: 'Cone (Diaphragm)',
+                    badge: 'Sound Generation',
+                    color: '#E5A93C',
+                    explanation: 'A light paper or plastic cone that moves back and forth and pushes the air to create sound waves. A bigger movement gives a louder sound, and a faster movement gives a higher pitch.'
+                },
+                {
+                    name: 'Voice Coil',
+                    badge: 'Electromagnet',
+                    color: '#38BDF8',
+                    explanation: 'A coil of thin copper wire attached to the back of the cone. When the audio signal flows through it, it becomes an electromagnet that is pushed and pulled by the fixed magnet, which moves the cone.'
+                },
+                {
+                    name: 'Magnet',
+                    badge: 'Fixed Magnetic Field',
+                    color: '#A78BFA',
+                    explanation: 'A heavy ring magnet fixed at the back of the driver. Its steady magnetic field is what the voice coil pushes against, so a stronger magnet gives a stronger push.'
+                },
+                {
+                    name: 'Surround & Dust Cap',
+                    badge: 'Support & Protection',
+                    color: '#22D3EE',
+                    explanation: 'The flexible rubber or foam surround around the edge lets the cone move freely while holding it centred. The dust cap covers the middle of the cone and keeps dust out of the voice coil.'
+                },
+                {
+                    name: 'Amplifier Board',
+                    badge: 'Signal Boosting',
+                    color: '#34D399',
+                    explanation: 'Takes the weak audio signal from the computer or phone and boosts it with an amplifier chip so it has enough power to move the voice coil. Without it the sound would be too quiet to hear.'
+                },
+                {
+                    name: 'Volume Knob & Wiring',
+                    badge: 'Control & Connections',
+                    color: '#FB923C',
+                    explanation: 'The volume knob is a variable resistor (potentiometer) that raises or lowers the signal level. Copper wires carry power into the board and the amplified signal out to the driver.'
+                }
+            ],
+            outcomes: [
+                'Identified the main parts of a speaker and explained what each one does.',
+                'Understood how a coil and a magnet work together to turn electricity into motion and then into sound.',
+                'Learned why an amplifier is needed between the audio source and the driver.',
+                'Saw a real example of an output device, the opposite of the sensors in Project 1.'
+            ],
+            specifications: [
+                { label: 'Driver Type', value: 'Cone driver with ring magnet' },
+                { label: 'Signal Path', value: 'Audio input → amplifier board → voice coil → cone' },
+                { label: 'Volume Control', value: 'Potentiometer (variable resistor)' },
+                { label: 'Wiring', value: 'Copper wires soldered to the board and driver' }
+            ]
+        },
+
+        'keyboard': {
+            badge: 'PROJECT 02 · ITEM 4 · KEYBOARD TEARDOWN',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Computer Keyboard: Internal Anatomy',
+            tagline: 'An opened membrane keyboard showing the keycaps, rubber domes, membrane layers and controller board, with each major part labelled.',
+            status: 'Opened & Labelled',
+            images: [
+                {
+                    url: 'images/project2/keyboard_labelled.png',
+                    fallback: 'images/project2/keyboard_labelled.png',
+                    title: 'Labelled Internal View',
+                    caption: 'Top view of the opened keyboard with its main parts labelled.'
+                },
+                {
+                    url: 'images/project2/keyboard_top.png',
+                    fallback: 'images/project2/keyboard_top.png',
+                    title: 'Top View',
+                    caption: 'Flat top-down view of the layers, controller board and cable.'
+                },
+                {
+                    url: 'images/project2/keyboard_side.png',
+                    fallback: 'images/project2/keyboard_side.png',
+                    title: 'Side View',
+                    caption: 'Side profile showing the order of the layers from keycaps to backplate.'
+                }
+                // Add more images here: put a comma after the entry above, then copy a block
+            ],
+            objective: 'The aim was to find out how pressing a key becomes a letter on the screen: open a keyboard, identify its layers and controller board, and understand how a single press is detected.',
+            sensorsExplained: [
+                {
+                    name: 'Keycaps',
+                    badge: 'User Input',
+                    color: '#E5A93C',
+                    explanation: 'Plastic caps that you press with your fingers. Each one sits on a small plunger or scissor mechanism that keeps it level and pushes down on the dome underneath.'
+                },
+                {
+                    name: 'Rubber Domes',
+                    badge: 'Spring & Feedback',
+                    color: '#A78BFA',
+                    explanation: 'Soft rubber domes under each key spring the key back up after a press and give the clicking feel. When pressed, a dome pushes the membrane layers together at that spot.'
+                },
+                {
+                    name: 'Membrane Layers',
+                    badge: 'Switch Matrix',
+                    color: '#38BDF8',
+                    explanation: 'Three thin plastic sheets: the top and bottom sheets carry printed conductive tracks, and the middle sheet has holes. Pressing a key pushes the top track through the hole to touch the bottom track, which closes a circuit at that key position.'
+                },
+                {
+                    name: 'Controller Board',
+                    badge: 'Key Detection',
+                    color: '#34D399',
+                    explanation: 'A small board that scans the rows and columns of tracks many times a second, finds which key position closed a circuit, converts it into a key code and sends it to the computer.'
+                },
+                {
+                    name: 'Ribbon Connector',
+                    badge: 'Signal Link',
+                    color: '#22D3EE',
+                    explanation: 'A flat flexible connector that carries the track connections from the membrane layers to the controller board so the board can read every key position.'
+                },
+                {
+                    name: 'USB Cable & Backplate',
+                    badge: 'Connection & Support',
+                    color: '#FB923C',
+                    explanation: 'The USB cable carries power to the keyboard and key data to the computer. The backplate holds the layers flat and gives the whole keyboard its strength.'
+                }
+            ],
+            outcomes: [
+                'Identified the layers and main parts of a keyboard and explained what each one does.',
+                'Understood how a switch matrix lets many keys share a few wires.',
+                'Learned how a controller board turns a physical press into a key code.',
+                'Connected the idea of contact switches to the touch sensor from Project 1.'
+            ],
+            specifications: [
+                { label: 'Switch Type', value: 'Rubber dome membrane' },
+                { label: 'Membrane', value: 'Three layers with printed conductive tracks' },
+                { label: 'Detection', value: 'Row and column matrix scanning' },
+                { label: 'Connection', value: 'USB cable' }
             ]
         },
 
