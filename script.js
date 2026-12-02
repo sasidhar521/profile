@@ -586,7 +586,15 @@ document.addEventListener('DOMContentLoaded', () => {
                     image: 'images/project2/keyboard_labelled.png',
                     tag: '3 Photos'
                 },
-                { id: 'item5', number: 5, ready: false, title: 'Item 5', desc: 'Details coming soon.' }
+                {
+                    id: 'mouse',
+                    number: 5,
+                    ready: true,
+                    title: 'Computer Mouse',
+                    desc: 'Optical sensor, scroll wheel, click switches and circuit board.',
+                    image: 'images/project2/mouse_labelled.png',
+                    tag: '3 Photos'
+                }
             ]
         },
 
@@ -945,6 +953,86 @@ document.addEventListener('DOMContentLoaded', () => {
                 { label: 'Membrane', value: 'Three layers with printed conductive tracks' },
                 { label: 'Detection', value: 'Row and column matrix scanning' },
                 { label: 'Connection', value: 'USB cable' }
+            ]
+        },
+
+        'mouse': {
+            badge: 'PROJECT 02 · ITEM 5 · MOUSE TEARDOWN',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Computer Mouse: Internal Anatomy',
+            tagline: 'An opened optical mouse showing the sensor, scroll wheel, click switches and circuit board, with each major part labelled.',
+            status: 'Opened & Labelled',
+            images: [
+                {
+                    url: 'images/project2/mouse_labelled.png',
+                    fallback: 'images/project2/mouse_labelled.png',
+                    title: 'Labelled Internal View',
+                    caption: 'Top view of the opened mouse with its main parts labelled.'
+                },
+                {
+                    url: 'images/project2/mouse_top.png',
+                    fallback: 'images/project2/mouse_top.png',
+                    title: 'Top View',
+                    caption: 'Flat top-down view of the circuit board, sensor, switches and scroll wheel.'
+                },
+                {
+                    url: 'images/project2/mouse_side.png',
+                    fallback: 'images/project2/mouse_side.png',
+                    title: 'Side View',
+                    caption: 'Side profile showing how the shell sits above the board and switches.'
+                }
+                // Add more images here: put a comma after the entry above, then copy a block
+            ],
+            objective: 'The aim was to find out how a mouse knows where it moves and when a button is pressed: open one up, identify the sensor, switches and circuit board, and understand how each part sends information to the computer.',
+            sensorsExplained: [
+                {
+                    name: 'Optical Sensor',
+                    badge: 'Movement Tracking',
+                    color: '#E5A93C',
+                    explanation: 'An LED lights the surface under the mouse and a tiny camera chip takes thousands of pictures every second. The chip compares each picture with the last one to work out which way and how fast the mouse moved.'
+                },
+                {
+                    name: 'Scroll Wheel & Encoder',
+                    badge: 'Rotation Sensing',
+                    color: '#38BDF8',
+                    explanation: 'The wheel turns a small encoder that counts how many notches pass by. Each notch sends a pulse, and the direction of the pulses tells the computer whether you scrolled up or down.'
+                },
+                {
+                    name: 'Click Microswitches',
+                    badge: 'Button Contacts',
+                    color: '#A78BFA',
+                    explanation: 'A small mechanical switch sits under each button. Pressing the button bends a thin metal leaf inside the switch, which clicks and closes the circuit so the board knows a click happened.'
+                },
+                {
+                    name: 'Circuit Board',
+                    badge: 'Controller',
+                    color: '#34D399',
+                    explanation: 'The small green board holds the controller chip. It reads the sensor, the wheel and the switches, then packs the movement and click data and sends it to the computer.'
+                },
+                {
+                    name: 'Cable',
+                    badge: 'Power & Data',
+                    color: '#22D3EE',
+                    explanation: 'The cable brings power to the mouse and carries its data back to the computer. Inside it are thin copper wires, each with its own job, soldered or plugged into the board.'
+                },
+                {
+                    name: 'Shells & Screws',
+                    badge: 'Housing',
+                    color: '#FB923C',
+                    explanation: 'The top and bottom plastic shells hold every part in the right position and give the mouse its shape. Small screws, often hidden under the feet, hold the two halves together.'
+                }
+            ],
+            outcomes: [
+                'Identified the main parts of a mouse and explained what each one does.',
+                'Understood how an optical sensor tracks movement without any moving ball.',
+                'Compared mechanical contacts (click switches) with the touch sensor from Project 1.',
+                'Saw how one small controller chip combines many inputs into one signal for the computer.'
+            ],
+            specifications: [
+                { label: 'Tracking', value: 'Optical (LED light and image sensor)' },
+                { label: 'Buttons', value: 'Mechanical microswitches' },
+                { label: 'Scrolling', value: 'Wheel with rotary encoder' },
+                { label: 'Connection', value: 'Cable to the computer' }
             ]
         },
 
