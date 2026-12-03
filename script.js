@@ -583,8 +583,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     ready: true,
                     title: 'Computer Keyboard',
                     desc: 'Keycaps, rubber domes, membrane layers and controller board.',
-                    image: 'images/project2/keyboard_labelled.png',
-                    tag: '3 Photos'
+                    image: 'images/project2/keyboard_5.jpeg',
+                    tag: '5 Photos'
                 },
                 {
                     id: 'mouse',
@@ -880,30 +880,42 @@ document.addEventListener('DOMContentLoaded', () => {
             badge: 'PROJECT 02 · ITEM 4 · KEYBOARD TEARDOWN',
             institution: 'Alliance University · Batch 2030',
             title: 'Computer Keyboard: Internal Anatomy',
-            tagline: 'An opened membrane keyboard showing the keycaps, rubber domes, membrane layers and controller board, with each major part labelled.',
-            status: 'Opened & Labelled',
+            tagline: 'An opened wired USB keyboard showing the rubber domes, membrane sheet with printed tracks, and the small controller board, with each major part explained.',
+            status: 'Opened & Documented',
             images: [
                 {
-                    url: 'images/project2/keyboard_labelled.png',
-                    fallback: 'images/project2/keyboard_labelled.png',
-                    title: 'Labelled Internal View',
-                    caption: 'Top view of the opened keyboard with its main parts labelled.'
+                    url: 'images/project2/keyboard_5.jpeg',
+                    fallback: 'images/project2/keyboard_5.jpeg',
+                    title: 'Complete Keyboard (Before Opening)',
+                    caption: 'The complete wired USB keyboard with all its keys and cable, before it was taken apart.'
                 },
                 {
-                    url: 'images/project2/keyboard_top.png',
-                    fallback: 'images/project2/keyboard_top.png',
-                    title: 'Top View',
-                    caption: 'Flat top-down view of the layers, controller board and cable.'
+                    url: 'images/project2/keyboard_4.jpeg',
+                    fallback: 'images/project2/keyboard_4.jpeg',
+                    title: 'Opened Keyboard: Membrane Sheet in Place',
+                    caption: 'The base case opened with the transparent membrane sheet laid over the rubber domes, and the controller board and USB cable at the top.'
                 },
                 {
-                    url: 'images/project2/keyboard_side.png',
-                    fallback: 'images/project2/keyboard_side.png',
-                    title: 'Side View',
-                    caption: 'Side profile showing the order of the layers from keycaps to backplate.'
+                    url: 'images/project2/keyboard_3.jpeg',
+                    fallback: 'images/project2/keyboard_3.jpeg',
+                    title: 'Rubber Domes and Membrane Side by Side',
+                    caption: 'The membrane lifted off to show the grey rubber domes in the base, with the small controller board and the membrane sheet beside it.'
+                },
+                {
+                    url: 'images/project2/keyboard_1.jpeg',
+                    fallback: 'images/project2/keyboard_1.jpeg',
+                    title: 'Membrane Sheet with Printed Tracks',
+                    caption: 'The thin transparent sheet with black conductive tracks and a round contact point under every key, ending in a flat tail that connects to the board.'
+                },
+                {
+                    url: 'images/project2/keyboard_2.jpeg',
+                    fallback: 'images/project2/keyboard_2.jpeg',
+                    title: 'Controller Board Close-Up',
+                    caption: 'The small brown circuit board with its row and column pins, three lock-indicator LEDs, capacitors and the USB cable wires soldered to it.'
                 }
                 // Add more images here: put a comma after the entry above, then copy a block
             ],
-            objective: 'The aim was to find out how pressing a key becomes a letter on the screen: open a keyboard, identify its layers and controller board, and understand how a single press is detected.',
+            objective: 'The aim was to find out how pressing a key becomes a letter on the screen: open a real keyboard, identify its layers and controller board, and understand how a single press is detected.',
             sensorsExplained: [
                 {
                     name: 'Keycaps',
@@ -915,31 +927,31 @@ document.addEventListener('DOMContentLoaded', () => {
                     name: 'Rubber Domes',
                     badge: 'Spring & Feedback',
                     color: '#A78BFA',
-                    explanation: 'Soft rubber domes under each key spring the key back up after a press and give the clicking feel. When pressed, a dome pushes the membrane layers together at that spot.'
+                    explanation: 'Soft grey rubber domes sit under every key in the base. They spring the key back up after a press and give the clicking feel. When pressed, a dome pushes the membrane sheet down onto the contact below it.'
                 },
                 {
-                    name: 'Membrane Layers',
+                    name: 'Membrane Sheet & Tracks',
                     badge: 'Switch Matrix',
                     color: '#38BDF8',
-                    explanation: 'Three thin plastic sheets: the top and bottom sheets carry printed conductive tracks, and the middle sheet has holes. Pressing a key pushes the top track through the hole to touch the bottom track, which closes a circuit at that key position.'
+                    explanation: 'Thin transparent plastic sheets printed with black conductive tracks and a round contact point under each key. Pressing a key brings two contacts together and closes a circuit at that position. The tracks end in a flat tail that connects to the controller board.'
                 },
                 {
                     name: 'Controller Board',
                     badge: 'Key Detection',
                     color: '#34D399',
-                    explanation: 'A small board that scans the rows and columns of tracks many times a second, finds which key position closed a circuit, converts it into a key code and sends it to the computer.'
+                    explanation: 'A small circuit board with pins marked for rows and columns. It scans the tracks many times a second, finds which key position closed a circuit, converts it into a key code and sends it to the computer.'
                 },
                 {
-                    name: 'Ribbon Connector',
-                    badge: 'Signal Link',
+                    name: 'Indicator LEDs',
+                    badge: 'Status Lights',
                     color: '#22D3EE',
-                    explanation: 'A flat flexible connector that carries the track connections from the membrane layers to the controller board so the board can read every key position.'
+                    explanation: 'Three small green LEDs on the board show the Num Lock, Caps Lock and Scroll Lock status. The controller switches them on and off when the computer or the lock keys change the state.'
                 },
                 {
-                    name: 'USB Cable & Backplate',
+                    name: 'USB Cable & Base Case',
                     badge: 'Connection & Support',
                     color: '#FB923C',
-                    explanation: 'The USB cable carries power to the keyboard and key data to the computer. The backplate holds the layers flat and gives the whole keyboard its strength.'
+                    explanation: 'The USB cable carries power to the keyboard and key data to the computer, and its wires are soldered to the controller board. The black plastic base holds the rubber domes, the membrane and the board in the right place.'
                 }
             ],
             outcomes: [
@@ -949,10 +961,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 'Connected the idea of contact switches to the touch sensor from Project 1.'
             ],
             specifications: [
+                { label: 'Type', value: 'Wired USB keyboard' },
                 { label: 'Switch Type', value: 'Rubber dome membrane' },
-                { label: 'Membrane', value: 'Three layers with printed conductive tracks' },
                 { label: 'Detection', value: 'Row and column matrix scanning' },
-                { label: 'Connection', value: 'USB cable' }
+                { label: 'Indicators', value: 'Num, Caps and Scroll Lock LEDs' },
+                { label: 'Connection', value: 'USB cable soldered to controller board' }
             ]
         },
 
