@@ -470,7 +470,7 @@ document.addEventListener('DOMContentLoaded', () => {
             status: 'Calibrated & Tested',
             images: [
                 {
-                    url: 'images/project1/ultrasonic_JPG.jpeg',
+                    url: 'images/project1/ultrasonic.JPG.jpeg',
                     fallback: 'images/project1/ultrasonic_JPG.jpeg',
                     title: 'Ultrasonic Distance Alert Circuit',
                     caption: 'HC-SR04 on the breadboard with a red LED, resistor and buzzer, all wired to the Arduino UNO R4 Minima.'
