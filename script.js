@@ -436,108 +436,571 @@ document.addEventListener('DOMContentLoaded', () => {
        9. DEEP DIVE DETAIL MODAL ENGINE & INTERACTIVE PHOTO GALLERY
        ========================================================================== */
     const itemDetailsDatabase = {
+       /* ==================================================================
+           PROJECT 1 HUB: 22 sensor cards (10 ready in this batch).
+           To add a sensor later: add a subItems entry (ready: true) and a
+           matching detail entry below with the same id.
+           ================================================================== */
         'sensors': {
             badge: 'PROJECT 01 · EMBEDDED SYSTEMS & HARDWARE',
             institution: 'Alliance University · Batch 2030',
-            title: 'Sensors: Ultrasonic, Infrared, Touch Sensor',
-            tagline: 'Hands-on hardware study: understanding physical transducer working procedures, pinouts, and signal response.',
-            status: 'Calibrated & Benchmarked',
-            images: [
-                {
-                    url: 'images/project1/UTIA_1.jpeg',
-                    fallback: 'images/project1/UTIA_1.jpeg',
-                    title: 'Multi-Sensor Testbed & Breadboard Wiring Rig'
-                },
-                {
-                    url: 'images/project1/UTIA_2.jpeg',
-                    fallback: 'images/project1/UTIA_2.jpeg',
-                    title: 'Pinout Interfacing, Power Distribution & Pull-Up Configuration',
-                    caption: 'Detailed jumper routing connecting VCC, GND, Echo/Trig, and output state pins to microcontroller signal buses.'
-                },
-                {
-                    url: 'images/project1/UTIA_3.jpeg',
-                    fallback: 'images/project1/UTIA_3.jpeg',
-                    title: 'Live Signal Verification & Active Proximity Testing',
-                    caption: 'Benchmarking acoustic pulse delays and digital switching thresholds in real-time under laboratory conditions.'
-                },
-                {
-                    url: 'images/project1/infrared_1.jpeg',
-                    fallback: 'images/project1/infrared_1.jpeg',
-                    title: 'Infrared Sensor Setup'
-                },
-                {
-                    url: 'images/project1/angletilt_1.jpeg',
-                    fallback: 'images/project1/angletilt_1.jpeg',
-                    title: 'Angle Tilt Sensor'
-                },
-                {
-                    url: 'images/project1/angle tilt_2.jpeg',
-                    fallback: 'images/project1/angletilt_2.jpeg',
-                    title: 'Angle Tilt Sensor Testing'
-                },
-                {
-                    url: 'images/project1/LRSA_1.jpeg',
-                    fallback: 'images/project1/LRSA_1.jpeg',
-                    title: 'LRSA Circuit on Breadboard'
-                },
-                {
-                    url: 'images/project1/LSRA_2.jpeg',
-                    fallback: 'images/project1/LRSA_2.jpeg',
-                    title: 'LRSA Circuit Testing'
-                },
-                {
-                    url: 'images/project1/magnetuc hallineear_1.jpeg',
-                    fallback: 'images/project1/magnetic_hall_linear_1.jpeg',
-                    title: 'Linear Magnetic Hall Sensor'
-                },
-                {
-                    url: 'images/project1/soil moisture.jpeg',
-                    fallback: 'images/project1/soil_moisture.jpeg',
-                    title: 'Soil Moisture Sensor'
-                },
-                {
-                    url: 'images/project1/temp_1.jpeg',
-                    fallback: 'images/project1/temp_1.jpeg',
-                    title: 'Temperature Sensor'
-                }
-                // Your last image goes here: add a comma after the entry above, then copy a block
-            ],
-            objective: 'There was no pre-existing problem statement or artificial challenge for this project. Our primary objective was hands-on discovery: we wanted to know exactly how real sensors work, observe physical phenomena conversion into electrical signals, and master the complete operating procedure through direct breadboard prototyping.',
-            sensorsExplained: [
-                {
-                    name: 'Ultrasonic Sensor (HC-SR04)',
-                    badge: 'Acoustic Time-of-Flight',
-                    color: '#E5A93C',
-                    explanation: 'Emits a 40 kHz high-frequency ultrasonic sound burst via a piezoelectric transmitter transducer and clocks the exact round-trip duration until the echo bounces off an obstacle and hits the receiver. The microcontroller computes distance using the formula: Distance = (Time × Speed of Sound in Air) / 2.'
-                },
-                {
-                    name: 'Infrared (IR) Sensor',
-                    badge: 'Optical Reflection & Photodetection',
-                    color: '#38BDF8',
-                    explanation: 'Constantly beams focused infrared light from an IR emitter LED. When an obstacle reflects this invisible light back into the onboard photodiode detector, the voltage drop across the comparator triggers an instantaneous digital logic shift (HIGH to LOW) to indicate proximity.'
-                },
-                {
-                    name: 'Touch Sensor (Capacitive TTP223)',
-                    badge: 'Electrostatic Capacitance Coupling',
-                    color: '#34D399',
-                    explanation: 'Continuously monitors dielectric capacitance on a conductive copper electrode pad. When a human finger touches or enters the near field, the body natural capacitance alters the charge level, triggering an onboard IC to output a stable, clean, debounced digital pulse.'
-                }
-            ],
-            outcomes: [
-                'Attained comprehensive mastery over the operating procedures, trigger signals, and return pulses of ultrasonic, optical, and capacitive transducers.',
-                'Learned how to solve real hardware edge cases: false reflections, acoustic dead zones (<2cm), ambient IR interference, and mechanical switch bounce.',
-                'Gained practical breadboard wiring, multimeter probing, and oscilloscope/logic analyzer signal verification skills.',
-                'Established the critical hardware foundation needed for autonomous mobile robots, obstacle avoidance algorithms, and embedded AI telemetry.'
-            ],
-            specifications: [
-                { label: 'Operating Voltage', value: '3.3V – 5.0V DC (Breadboard Bus)' },
-                { label: 'Ultrasonic Range', value: '2 cm to 400 cm (±3mm precision)' },
-                { label: 'IR Proximity Range', value: '2 cm to 30 cm (potentiometer adjustable)' },
-                { label: 'Touch Response Time', value: '< 60ms fast mode, low-power standby' },
-                { label: 'MCU Compatibility', value: 'Arduino Uno / ESP32 / Raspberry Pi Pico' }
+            title: 'Sensor Lab: Hands-On Study of 22 Sensors',
+            tagline: 'Twenty-two sensors wired, tested and explained on an Arduino UNO R4 Minima. Pick a sensor below to see its photos, how it works and what it can measure.',
+            hubLabel: 'Project 1',
+            total: 22,
+            subItems: [
+                { id: 's-ultrasonic', number: 1, ready: true, title: 'Ultrasonic Sensor', desc: 'Measures distance using the echo of a 40 kHz sound burst.', image: 'images/project1/ultrasonic_JPG.jpeg', tag: '2 Photos' },
+                { id: 's-tracking', number: 2, ready: true, title: 'Tracking Module', desc: 'Infrared reflection module that detects a surface or object.', image: 'images/project1/Tracking_module_1.jpeg', tag: '3 Photos' },
+                { id: 's-touch', number: 3, ready: true, title: 'Touch Sensor', desc: 'Capacitive touch pad that senses a finger without pressure.', image: 'images/project1/Touch_1.jpeg', tag: '2 Photos' },
+                { id: 's-temperature', number: 4, ready: true, title: 'Temperature & Humidity Sensor', desc: 'DHT11 digital sensor for air temperature and humidity.', image: 'images/project1/Temperature_1.jpeg', tag: '2 Photos' },
+                { id: 's-speed', number: 5, ready: true, title: 'Speed Sensor', desc: 'Slotted infrared sensor that counts pulses to measure speed.', image: 'images/project1/Speed_1.jpeg', tag: '2 Photos' },
+                { id: 's-soil', number: 6, ready: true, title: 'Soil Moisture Sensor', desc: 'Probe that senses how wet the soil is from its resistance.', image: 'images/project1/soilmoisture_JPG.jpeg', tag: '2 Photos' },
+                { id: 's-voltage', number: 7, ready: true, title: 'Voltage Sensor', desc: 'Scales a DC voltage down so Arduino can read it safely.', image: 'images/project1/Voltage_1.jpeg', tag: '2 Photos' },
+                { id: 's-vibration', number: 8, ready: true, title: 'Vibration Sensor', desc: 'Switch module that detects shaking and knocks.', image: 'images/project1/Vibration_1.jpeg', tag: '2 Photos' },
+                { id: 's-hall', number: 9, ready: true, title: 'Linear Magnetic Hall Sensor', desc: 'Senses magnetic field strength and polarity.', image: 'images/project1/magnetuc_hallineear_JPG.jpeg', tag: '1 Photo' },
+                { id: 's-laser', number: 10, ready: true, title: 'Laser Module', desc: 'Red laser diode module switched on and off by Arduino.', image: 'images/project1/Lazer_1.jpeg', tag: '2 Photos' }
             ]
         },
 
+        's-ultrasonic': {
+            badge: 'PROJECT 01 · SENSOR 1 · ULTRASONIC DISTANCE',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Ultrasonic Sensor (HC-SR04)',
+            tagline: 'Measuring distance with sound: a 40 kHz burst goes out, and the time the echo takes to return becomes a distance.',
+            status: 'Calibrated & Tested',
+            images: [
+                {
+                    url: 'images/project1/ultrasonic_JPG.jpeg',
+                    fallback: 'images/project1/ultrasonic_JPG.jpeg',
+                    title: 'Ultrasonic Distance Alert Circuit',
+                    caption: 'HC-SR04 on the breadboard with a red LED, resistor and buzzer, all wired to the Arduino UNO R4 Minima.'
+                },
+                {
+                    url: 'images/project1/ultrasonic_1.jpeg',
+                    fallback: 'images/project1/ultrasonic_1.jpeg',
+                    title: 'Ultrasonic Sensor with LED Indicator',
+                    caption: 'Jumper wires carry VCC, GND, Trig and Echo between the sensor and the Arduino, with an LED as the output.'
+                }
+            ],
+            objective: 'There was no pre-set problem statement. The aim was hands-on discovery: to see how a sensor can measure distance using sound, and to turn that distance into a visible and audible alert.',
+            sensorsExplained: [
+                {
+                    name: 'Transmitter & Receiver',
+                    badge: 'Piezo Transducers',
+                    color: '#E5A93C',
+                    explanation: 'The two metal cylinders on the front are a speaker and a microphone for ultrasound. One sends out a 40 kHz burst that humans cannot hear, and the other listens for the echo bouncing back from an obstacle.'
+                },
+                {
+                    name: 'Trig & Echo Pins',
+                    badge: 'Time-of-Flight Measurement',
+                    color: '#38BDF8',
+                    explanation: 'Arduino sends a 10 microsecond pulse to Trig. The sensor then raises Echo for as long as the sound takes to go out and come back. Distance = (time x speed of sound) / 2.'
+                },
+                {
+                    name: 'LED & Buzzer Alert',
+                    badge: 'Output Response',
+                    color: '#34D399',
+                    explanation: 'The Arduino compares the measured distance with a limit. When an object is closer than the limit, it switches on the red LED and the buzzer, like a parking sensor.'
+                }
+            ],
+            outcomes: [
+                'Understood how time of flight of sound is converted into a distance reading.',
+                'Learned to wire and trigger a sensor that uses separate Trig and Echo pins.',
+                'Built a working proximity alert using an LED, a resistor and a buzzer.'
+            ],
+            specifications: [
+                { label: 'Operating Voltage', value: '5V DC' },
+                { label: 'Range', value: '2 cm to 400 cm' },
+                { label: 'Frequency', value: '40 kHz' },
+                { label: 'Trigger Pulse', value: '10 microseconds' }
+            ]
+        },
+
+        's-tracking': {
+            badge: 'PROJECT 01 · SENSOR 2 · TRACKING MODULE',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Tracking Module (Infrared Reflective)',
+            tagline: 'An infrared emitter and receiver pair that notices when a surface or object reflects its light back.',
+            status: 'Tested & Verified',
+            images: [
+                {
+                    url: 'images/project1/Tracking_module_1.jpeg',
+                    fallback: 'images/project1/Tracking_module_1.jpeg',
+                    title: 'Tracking Module Test Setup',
+                    caption: 'The module wired to the Arduino UNO R4 Minima, with an external LED and resistor as the output indicator.'
+                },
+                {
+                    url: 'images/project1/Tracking_modul_2e.jpeg',
+                    fallback: 'images/project1/Tracking_modul_2e.jpeg',
+                    title: 'Module Indicator LED Responding',
+                    caption: 'The status LED on the module changes as the object comes into range of the infrared beam.'
+                },
+                {
+                    url: 'images/project1/Tracking_module_3.jpeg',
+                    fallback: 'images/project1/Tracking_module_3.jpeg',
+                    title: 'Detection Switches the Output LED',
+                    caption: 'When the module detects a reflection, the Arduino turns the external LED on.'
+                }
+            ],
+            objective: 'There was no pre-set problem statement. The aim was to find out how a small module can tell a light surface from a dark one or an object from empty space, the idea behind line-following robots.',
+            sensorsExplained: [
+                {
+                    name: 'IR Emitter & Receiver',
+                    badge: 'Optical Reflection',
+                    color: '#E5A93C',
+                    explanation: 'An infrared LED sends out invisible light. A photodiode or phototransistor next to it measures how much comes back. Light surfaces reflect a lot, dark surfaces reflect very little.'
+                },
+                {
+                    name: 'Comparator & Sensitivity Knob',
+                    badge: 'Threshold Setting',
+                    color: '#38BDF8',
+                    explanation: 'An onboard comparator chip compares the received signal with a level set by the blue potentiometer. Turning the knob changes how strong the reflection must be before the module reacts.'
+                },
+                {
+                    name: 'Digital Output & Indicator LED',
+                    badge: 'Logic Signal',
+                    color: '#34D399',
+                    explanation: 'The output pin switches between HIGH and LOW when a detection happens, and a small LED on the board shows the same state. The Arduino reads this pin to decide what to do next.'
+                }
+            ],
+            outcomes: [
+                'Understood how reflected infrared light is turned into a digital signal.',
+                'Learned to tune detection sensitivity with the on-board potentiometer.',
+                'Built the sensing foundation for line-following and obstacle-avoiding robots.'
+            ],
+            specifications: [
+                { label: 'Operating Voltage', value: '3.3V to 5V DC' },
+                { label: 'Output', value: 'Digital (HIGH / LOW)' },
+                { label: 'Sensitivity', value: 'Adjustable by potentiometer' },
+                { label: 'Detection Range', value: 'Short range, depends on surface colour' }
+            ]
+        },
+
+        's-touch': {
+            badge: 'PROJECT 01 · SENSOR 3 · CAPACITIVE TOUCH',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Touch Sensor (Capacitive TTP223)',
+            tagline: 'A touch pad that senses the electrical effect of a finger, with no moving parts and no pressure needed.',
+            status: 'Tested & Verified',
+            images: [
+                {
+                    url: 'images/project1/Touch_1.jpeg',
+                    fallback: 'images/project1/Touch_1.jpeg',
+                    title: 'Touch Sensor Module Connected to Arduino',
+                    caption: 'The round touch pad with its three wires (power, ground, signal) going to the Arduino UNO R4 Minima.'
+                },
+                {
+                    url: 'images/project1/Touch_2.jpeg',
+                    fallback: 'images/project1/Touch_2.jpeg',
+                    title: 'Finger Touch Turns the LED On',
+                    caption: 'Touching the pad changes the output state, and the Arduino lights the blue LED.'
+                }
+            ],
+            objective: 'There was no pre-set problem statement. The aim was to see how a surface can detect a touch electronically, as used in touch lamps, lift buttons and phone screens.',
+            sensorsExplained: [
+                {
+                    name: 'Touch Pad Electrode',
+                    badge: 'Capacitance Sensing',
+                    color: '#34D399',
+                    explanation: 'The concentric rings are a copper electrode that holds a tiny electric charge. A finger nearby changes the capacitance of the pad, because the human body can store charge.'
+                },
+                {
+                    name: 'TTP223 Controller IC',
+                    badge: 'Signal Processing',
+                    color: '#E5A93C',
+                    explanation: 'The small chip on the back watches the capacitance. When it sees the change caused by a finger, it outputs a clean, debounced digital pulse, so no extra filtering code is needed.'
+                },
+                {
+                    name: 'Output & LED Response',
+                    badge: 'Digital Signal',
+                    color: '#38BDF8',
+                    explanation: 'The signal pin goes HIGH on touch and LOW when released. The Arduino reads it and switches the blue LED, showing the touch in real time.'
+                }
+            ],
+            outcomes: [
+                'Understood how capacitance change is used to detect touch.',
+                'Saw why a touch IC gives a stable output without mechanical switch bounce.',
+                'Connected the idea to everyday touch buttons and screens.'
+            ],
+            specifications: [
+                { label: 'Operating Voltage', value: '2.0V to 5.5V DC' },
+                { label: 'Response Time', value: 'Under 60 ms in fast mode' },
+                { label: 'Output', value: 'Digital (HIGH on touch)' },
+                { label: 'Pins', value: 'VCC, GND, Signal' }
+            ]
+        },
+
+        's-temperature': {
+            badge: 'PROJECT 01 · SENSOR 4 · TEMPERATURE & HUMIDITY',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Temperature & Humidity Sensor (DHT11)',
+            tagline: 'A digital sensor that reports air temperature and relative humidity over a single data wire.',
+            status: 'Reading Verified',
+            images: [
+                {
+                    url: 'images/project1/Temperature_1.jpeg',
+                    fallback: 'images/project1/Temperature_1.jpeg',
+                    title: 'DHT11 Module Wired to Arduino',
+                    caption: 'The blue DHT11 module connected through a breadboard to power, ground and a digital pin on the Arduino UNO R4 Minima.'
+                },
+                {
+                    url: 'images/project1/Temperature_2.jpeg',
+                    fallback: 'images/project1/Temperature_2.jpeg',
+                    title: 'DHT11 Close-Up with Wiring',
+                    caption: 'Another view of the sensor module and its three jumper wires: supply, ground and data.'
+                }
+            ],
+            objective: 'There was no pre-set problem statement. The aim was to learn how a small, cheap sensor measures two different things (temperature and humidity) and sends both to the Arduino as numbers.',
+            sensorsExplained: [
+                {
+                    name: 'Thermistor (Temperature)',
+                    badge: 'Resistance vs Temperature',
+                    color: '#FB923C',
+                    explanation: 'Inside the blue case is a thermistor, a resistor whose value changes with temperature. The chip measures that change and converts it into degrees Celsius.'
+                },
+                {
+                    name: 'Capacitive Humidity Element',
+                    badge: 'Moisture Sensing',
+                    color: '#38BDF8',
+                    explanation: 'Two electrodes with a moisture-absorbing layer between them form a small capacitor. More humidity in the air changes the capacitance, which the chip converts into relative humidity.'
+                },
+                {
+                    name: 'Single-Wire Digital Output',
+                    badge: 'Data Protocol',
+                    color: '#34D399',
+                    explanation: 'A small chip inside does the conversion and sends both readings to the Arduino over one data pin as a stream of timed pulses, which a library decodes into numbers.'
+                }
+            ],
+            outcomes: [
+                'Understood how one module can sense two physical quantities.',
+                'Learned how a digital sensor sends data over a single wire.',
+                'Gained experience reading environmental data for monitoring projects.'
+            ],
+            specifications: [
+                { label: 'Temperature Range', value: '0 C to 50 C (about +/- 2 C)' },
+                { label: 'Humidity Range', value: '20% to 90% RH (about +/- 5%)' },
+                { label: 'Sampling Rate', value: 'About 1 reading per second' },
+                { label: 'Operating Voltage', value: '3.3V to 5.5V DC' }
+            ]
+        },
+
+        's-speed': {
+            badge: 'PROJECT 01 · SENSOR 5 · SPEED SENSOR',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Speed Sensor (Slotted Infrared)',
+            tagline: 'A U-shaped sensor that counts every time something passes through its slot, which gives rotational speed.',
+            status: 'Tested & Verified',
+            images: [
+                {
+                    url: 'images/project1/Speed_1.jpeg',
+                    fallback: 'images/project1/Speed_1.jpeg',
+                    title: 'Speed Sensor Slot Test',
+                    caption: 'The slotted module wired to the Arduino, with its green LED showing the output state.'
+                },
+                {
+                    url: 'images/project1/Speed_2.jpeg',
+                    fallback: 'images/project1/Speed_2.jpeg',
+                    title: 'Beam Interrupted in the Slot',
+                    caption: 'Placing an object in the slot blocks the infrared beam and the output changes.'
+                }
+            ],
+            objective: 'There was no pre-set problem statement. The aim was to see how motors and wheels can be measured: a disc with holes spins through the slot, and every interruption becomes a pulse that Arduino can count.',
+            sensorsExplained: [
+                {
+                    name: 'IR LED & Phototransistor Slot',
+                    badge: 'Beam Interruption',
+                    color: '#E5A93C',
+                    explanation: 'An infrared LED sits on one arm of the U and a light detector on the other. As long as the beam is clear the detector conducts. Anything passing through the slot blocks the beam.'
+                },
+                {
+                    name: 'Comparator Board',
+                    badge: 'Clean Pulse Output',
+                    color: '#38BDF8',
+                    explanation: 'A comparator chip turns the weak detector signal into a sharp HIGH or LOW pulse, and an on-board LED shows the state.'
+                },
+                {
+                    name: 'Pulse Counting for RPM',
+                    badge: 'Speed Calculation',
+                    color: '#34D399',
+                    explanation: 'The Arduino counts pulses over a fixed time. With a disc that has N slots, RPM = (pulses / N) x (60 / seconds).'
+                }
+            ],
+            outcomes: [
+                'Understood how interrupting a light beam produces countable pulses.',
+                'Learned the pulse-to-RPM calculation used in motor speed measurement.',
+                'Saw how the same idea is used in encoders and wheel counters for robots.'
+            ],
+            specifications: [
+                { label: 'Operating Voltage', value: '3.3V to 5V DC' },
+                { label: 'Output', value: 'Digital pulse on every interruption' },
+                { label: 'Detection', value: 'Infrared beam break' },
+                { label: 'Pins', value: 'VCC, GND, Output' }
+            ]
+        },
+
+        's-soil': {
+            badge: 'PROJECT 01 · SENSOR 6 · SOIL MOISTURE',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Soil Moisture Sensor',
+            tagline: 'A two-prong probe that measures how wet the soil is, the sensor behind automatic plant watering.',
+            status: 'Calibrated & Tested',
+            images: [
+                {
+                    url: 'images/project1/soilmoisture_JPG.jpeg',
+                    fallback: 'images/project1/soilmoisture_JPG.jpeg',
+                    title: 'Soil Moisture Probe Test',
+                    caption: 'The probe and its control board connected to the Arduino, with an LED on the breadboard as the output.'
+                },
+                {
+                    url: 'images/project1/soil_moistture_JPG.jpeg',
+                    fallback: 'images/project1/soil_moistture_JPG.jpeg',
+                    title: 'Probe Prongs and Wiring',
+                    caption: 'Close view of the fork-shaped probe held for testing, with power, ground and signal wires to the board.'
+                }
+            ],
+            objective: 'There was no pre-set problem statement. The aim was to learn how water content can be measured electrically, and to turn that reading into an on/off decision such as switching an LED or a pump.',
+            sensorsExplained: [
+                {
+                    name: 'Two-Prong Probe',
+                    badge: 'Resistance Sensing',
+                    color: '#E5A93C',
+                    explanation: 'Two exposed metal prongs act as electrodes. Wet soil conducts electricity better, so the resistance between the prongs drops as moisture rises.'
+                },
+                {
+                    name: 'Comparator Control Board',
+                    badge: 'Analog & Digital Output',
+                    color: '#38BDF8',
+                    explanation: 'The board converts the probe signal into an analog output (A0) and, with a potentiometer threshold, a digital output (D0) that flips when the soil is wet or dry enough.'
+                },
+                {
+                    name: 'LED Response',
+                    badge: 'Visual Feedback',
+                    color: '#34D399',
+                    explanation: 'The Arduino reads the sensor and switches the LED according to the moisture level, standing in for a pump or an alarm in a real irrigation system.'
+                }
+            ],
+            outcomes: [
+                'Understood how soil water content changes electrical resistance.',
+                'Learned to use both analog readings and a digital threshold output.',
+                'Saw how this sensor fits into smart irrigation and agriculture projects.'
+            ],
+            specifications: [
+                { label: 'Operating Voltage', value: '3.3V to 5V DC' },
+                { label: 'Outputs', value: 'Analog (A0) and Digital (D0)' },
+                { label: 'Probe Type', value: 'Two-prong resistive probe' },
+                { label: 'Threshold', value: 'Adjustable by potentiometer' }
+            ]
+        },
+
+        's-voltage': {
+            badge: 'PROJECT 01 · SENSOR 7 · VOLTAGE SENSOR',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Voltage Sensor Module (0-25V DC)',
+            tagline: 'A voltage divider on a small board that lets a 5V Arduino safely measure a higher DC voltage such as a battery.',
+            status: 'Reading Verified',
+            images: [
+                {
+                    url: 'images/project1/Voltage_1.jpeg',
+                    fallback: 'images/project1/Voltage_1.jpeg',
+                    title: 'Measuring a 9V Battery',
+                    caption: 'The battery leads are connected to the blue screw terminal while the signal and ground wires go to the Arduino UNO R4 Minima.'
+                },
+                {
+                    url: 'images/project1/Voltage_2.jpeg',
+                    fallback: 'images/project1/Voltage_2.jpeg',
+                    title: 'Battery Connected to the Terminal',
+                    caption: 'Another view of the 9V battery connection during the voltage measurement test.'
+                }
+            ],
+            objective: 'There was no pre-set problem statement. The aim was to find out how a microcontroller that only accepts 0 to 5V on its pins can measure a higher voltage without being damaged.',
+            sensorsExplained: [
+                {
+                    name: 'Screw Terminal Input',
+                    badge: 'Measurement Input',
+                    color: '#38BDF8',
+                    explanation: 'The blue terminal block takes the positive and negative wires of the source being measured, here a 9V battery, so no soldering is needed.'
+                },
+                {
+                    name: 'Resistor Voltage Divider',
+                    badge: 'Voltage Scaling',
+                    color: '#E5A93C',
+                    explanation: 'Two resistors on the board divide the input voltage by 5. A 25V input becomes 5V at the output, which is safe for the Arduino analog pin.'
+                },
+                {
+                    name: 'Analog Reading & Calculation',
+                    badge: 'ADC Conversion',
+                    color: '#34D399',
+                    explanation: 'The Arduino reads the scaled voltage with its analog-to-digital converter, then multiplies by 5 in code to get the real voltage: Vin = Vout x 5.'
+                }
+            ],
+            outcomes: [
+                'Understood how a voltage divider scales a voltage down for safe measurement.',
+                'Learned to convert an ADC reading back into a real voltage.',
+                'Gained the basis for battery monitoring in robots and power projects.'
+            ],
+            specifications: [
+                { label: 'Input Range', value: '0 to 25V DC' },
+                { label: 'Divider Ratio', value: '5 : 1' },
+                { label: 'Output', value: 'Analog, 0 to 5V' },
+                { label: 'Resolution', value: 'About 0.024V per step (10-bit ADC)' }
+            ]
+        },
+
+        's-vibration': {
+            badge: 'PROJECT 01 · SENSOR 8 · VIBRATION SENSOR',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Vibration Sensor Module',
+            tagline: 'A shock switch on a small board that detects shaking, tapping and knocks and reports them as a digital signal.',
+            status: 'Tested & Verified',
+            images: [
+                {
+                    url: 'images/project1/Vibration_1.jpeg',
+                    fallback: 'images/project1/Vibration_1.jpeg',
+                    title: 'Vibration Sensor Test Setup',
+                    caption: 'The module held by hand and wired to the Arduino UNO R4 Minima, with an LED as the output.'
+                },
+                {
+                    url: 'images/project1/Vibration_2.jpeg',
+                    fallback: 'images/project1/Vibration_2.jpeg',
+                    title: 'Vibration Triggers the LED',
+                    caption: 'Shaking the module makes its indicator light up and the Arduino switches the blue LED on.'
+                }
+            ],
+            objective: 'There was no pre-set problem statement. The aim was to see how a device can feel a knock or shake, the idea used in alarms, tamper detection and machine monitoring.',
+            sensorsExplained: [
+                {
+                    name: 'Vibration Switch Element',
+                    badge: 'Mechanical Sensing',
+                    color: '#E5A93C',
+                    explanation: 'A small spring-type switch opens and closes rapidly when the module is shaken. It is the part that physically feels the vibration.'
+                },
+                {
+                    name: 'Comparator & Sensitivity Knob',
+                    badge: 'Threshold Setting',
+                    color: '#38BDF8',
+                    explanation: 'An onboard comparator cleans up the signal. The blue potentiometer sets how strong a vibration must be to count, so the module can be tuned from very sensitive to hard to trigger.'
+                },
+                {
+                    name: 'Digital Output & Indicator',
+                    badge: 'Logic Signal',
+                    color: '#34D399',
+                    explanation: 'The output pin changes state on vibration and a small LED on the board lights up. The Arduino reads the pin and switches the external LED.'
+                }
+            ],
+            outcomes: [
+                'Understood how a mechanical switch and a comparator detect vibration.',
+                'Learned to tune sensitivity so the sensor ignores small background movement.',
+                'Saw uses in anti-theft alarms, knock detection and equipment monitoring.'
+            ],
+            specifications: [
+                { label: 'Operating Voltage', value: '3.3V to 5V DC' },
+                { label: 'Output', value: 'Digital (HIGH / LOW)' },
+                { label: 'Sensitivity', value: 'Adjustable by potentiometer' },
+                { label: 'Indicator', value: 'On-board LED' }
+            ]
+        },
+
+        's-hall': {
+            badge: 'PROJECT 01 · SENSOR 9 · LINEAR MAGNETIC HALL',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Linear Magnetic Hall Sensor (HW-484)',
+            tagline: 'A sensor that turns the strength of a magnetic field into a voltage, so it can tell how close a magnet is.',
+            status: 'Tested & Verified',
+            images: [
+                {
+                    url: 'images/project1/magnetuc_hallineear_JPG.jpeg',
+                    fallback: 'images/project1/magnetuc_hallineear_JPG.jpeg',
+                    title: 'Hall Sensor Reacting to a Magnet',
+                    caption: 'A bar magnet brought close to the three-legged Hall element, with the module LED lit and the sensitivity knob being adjusted.'
+                }
+            ],
+            objective: 'There was no pre-set problem statement. The aim was to see how an invisible magnetic field can be measured electrically, as used in position sensors, speed sensors and current sensors.',
+            sensorsExplained: [
+                {
+                    name: 'Linear Hall Element',
+                    badge: 'Hall Effect',
+                    color: '#E5A93C',
+                    explanation: 'The small black three-legged part produces a voltage that changes in proportion to the magnetic field passing through it. A stronger field, or a different pole, gives a different output voltage.'
+                },
+                {
+                    name: 'Analog & Digital Outputs',
+                    badge: 'AO and DO Pins',
+                    color: '#38BDF8',
+                    explanation: 'The analog pin (AO) gives the field strength as a changing voltage. A comparator and the blue potentiometer also create a digital pin (DO) that switches when the field passes a chosen level.'
+                },
+                {
+                    name: 'Magnet Polarity',
+                    badge: 'Direction Sensing',
+                    color: '#34D399',
+                    explanation: 'Because the sensor is linear, the reading moves up or down depending on which pole of the magnet faces it, so it can show direction as well as strength.'
+                }
+            ],
+            outcomes: [
+                'Understood how the Hall effect converts a magnetic field into a voltage.',
+                'Learned the difference between the analog reading and the digital threshold output.',
+                'Saw uses in contactless position, speed and current measurement.'
+            ],
+            specifications: [
+                { label: 'Operating Voltage', value: '3.3V to 5V DC' },
+                { label: 'Outputs', value: 'Analog (AO) and Digital (DO)' },
+                { label: 'Sensing', value: 'Magnetic field strength and polarity' },
+                { label: 'Threshold', value: 'Adjustable by potentiometer' }
+            ]
+        },
+
+        's-laser': {
+            badge: 'PROJECT 01 · SENSOR 10 · LASER MODULE',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Laser Module (Red Laser Diode)',
+            tagline: 'A red laser diode on a small board that Arduino can switch on and off, used for beams, pointers and break-beam sensing.',
+            status: 'Tested & Verified',
+            images: [
+                {
+                    url: 'images/project1/Lazer_1.jpeg',
+                    fallback: 'images/project1/Lazer_1.jpeg',
+                    title: 'Laser Module Emitting a Red Beam',
+                    caption: 'The module powered from the Arduino UNO R4 Minima, projecting a bright red line onto the table.'
+                },
+                {
+                    url: 'images/project1/Lazer_2.jpeg',
+                    fallback: 'images/project1/Lazer_2.jpeg',
+                    title: 'Laser Module Wiring',
+                    caption: 'Three jumper wires connect the signal, power and ground pins of the module to the Arduino.'
+                }
+            ],
+            objective: 'There was no pre-set problem statement. The aim was to learn how a laser diode is controlled by a microcontroller, and how a narrow beam can be used with a light detector to sense objects crossing it.',
+            sensorsExplained: [
+                {
+                    name: 'Laser Diode',
+                    badge: 'Light Emission',
+                    color: '#F472B6',
+                    explanation: 'The brass barrel holds a laser diode with a small lens. It produces a narrow, bright red beam of a single wavelength that stays tight over long distances.'
+                },
+                {
+                    name: 'Control Pin',
+                    badge: 'On / Off Switching',
+                    color: '#38BDF8',
+                    explanation: 'The Arduino sets the signal pin HIGH to turn the beam on and LOW to turn it off. It can also be pulsed to send simple signals.'
+                },
+                {
+                    name: 'Break-Beam Use',
+                    badge: 'Application',
+                    color: '#34D399',
+                    explanation: 'Pointed at a light-sensing module such as an LDR, the beam forms a tripwire. When something crosses it, the detector output changes and the Arduino reacts.'
+                }
+            ],
+            outcomes: [
+                'Learned to control a laser module from an Arduino digital pin.',
+                'Understood the idea of a break-beam sensor for counting and security.',
+                'Practised laser safety: never point the beam at eyes or reflective surfaces.'
+            ],
+            specifications: [
+                { label: 'Operating Voltage', value: '5V DC' },
+                { label: 'Colour', value: 'Red (about 650 nm)' },
+                { label: 'Control', value: 'Digital on / off' },
+                { label: 'Safety', value: 'Never look directly into the beam' }
+            ]
+        },
         /* ==================================================================
            PROJECT 2 HUB: opens a page with 5 items.
            To finish item 3, 4 or 5: change `ready: false` to `ready: true`,
