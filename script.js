@@ -436,9 +436,9 @@ document.addEventListener('DOMContentLoaded', () => {
        9. DEEP DIVE DETAIL MODAL ENGINE & INTERACTIVE PHOTO GALLERY
        ========================================================================== */
     const itemDetailsDatabase = {
-       /* ==================================================================
-           PROJECT 1 HUB: 22 sensor cards (10 ready in this batch).
-           To add a sensor later: add a subItems entry (ready: true) and a
+        /* ==================================================================
+           PROJECT 1 HUB: sensor cards (22 slots, the rest show "Coming soon").
+           To add a card later: add an entry to subItems (ready: true) and a
            matching detail entry below with the same id.
            ================================================================== */
         'sensors': {
@@ -458,7 +458,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 { id: 's-voltage', number: 7, ready: true, title: 'Voltage Sensor', desc: 'Scales a DC voltage down so Arduino can read it safely.', image: 'images/project1/Voltage_1.jpeg', tag: '2 Photos' },
                 { id: 's-vibration', number: 8, ready: true, title: 'Vibration Sensor', desc: 'Switch module that detects shaking and knocks.', image: 'images/project1/Vibration_1.jpeg', tag: '2 Photos' },
                 { id: 's-hall', number: 9, ready: true, title: 'Linear Magnetic Hall Sensor', desc: 'Senses magnetic field strength and polarity.', image: 'images/project1/magnetuc_hallineear_JPG.jpeg', tag: '1 Photo' },
-                { id: 's-laser', number: 10, ready: true, title: 'Laser Module', desc: 'Red laser diode module switched on and off by Arduino.', image: 'images/project1/Lazer_1.jpeg', tag: '2 Photos' }
+                { id: 's-laser', number: 10, ready: true, title: 'Laser Module', desc: 'Red laser diode module switched on and off by Arduino.', image: 'images/project1/Lazer_1.jpeg', tag: '2 Photos' },
+                { id: 's-clipper', number: 11, ready: true, title: 'Clipper Circuit', desc: 'Diode circuit that cuts off part of a waveform, checked on an oscilloscope.', image: 'images/project1/clipper_setup.jpeg', tag: '4 Photos' }
             ]
         },
 
@@ -1001,6 +1002,92 @@ document.addEventListener('DOMContentLoaded', () => {
                 { label: 'Safety', value: 'Never look directly into the beam' }
             ]
         },
+
+        's-clipper': {
+            badge: 'PROJECT 01 · CARD 11 · CLIPPER CIRCUIT',
+            institution: 'Alliance University · Batch 2030',
+            title: 'Clipper Circuit (Diode Wave Clipper)',
+            tagline: 'A diode circuit that cuts off the part of a waveform above or below a chosen voltage, tested with a function generator and an oscilloscope.',
+            status: 'Tested on the Bench',
+            images: [
+                {
+                    url: 'images/project1/clipper_setup.jpeg',
+                    fallback: 'images/project1/clipper_setup.jpeg',
+                    title: 'Clipper Circuit Test Setup',
+                    caption: 'The oscilloscope, DC power supply and function generator on the bench, connected to the breadboard circuit with probes, while the laptop shows the circuit diagram.'
+                },
+                {
+                    url: 'images/project1/clipper_breadboard.jpeg',
+                    fallback: 'images/project1/clipper_breadboard.jpeg',
+                    title: 'Clipper Circuit on the Breadboard',
+                    caption: 'The circuit built on a breadboard with jumper wires and two oscilloscope probes attached to measure the signal.'
+                },
+                {
+                    url: 'images/project1/clipper_instruments.jpeg',
+                    fallback: 'images/project1/clipper_instruments.jpeg',
+                    title: 'Function Generator and DC Supply Settings',
+                    caption: 'The function generator set to a 1 V peak-to-peak sine wave and the DC supply set to 3.0 V with a 0.10 A limit.'
+                },
+                {
+                    url: 'images/project1/clipper_lab.jpeg',
+                    fallback: 'images/project1/clipper_lab.jpeg',
+                    title: 'Measuring on the Oscilloscope',
+                    caption: 'The team at the bench while the oscilloscope displays the waveform from the circuit.'
+                }
+            ],
+            objective: 'There was no pre-set problem statement. The aim was to see how a diode can shape a signal: feed a sine wave into a clipper circuit built on a breadboard, then compare the input and output waveforms on an oscilloscope.',
+            sensorsExplained: [
+                {
+                    name: 'Function Generator',
+                    badge: 'Input Signal',
+                    color: '#E5A93C',
+                    explanation: 'Produces the AC test signal that is fed into the clipper. Here it was set to a sine wave of 1 V peak to peak, so the effect of clipping is easy to see on the oscilloscope.'
+                },
+                {
+                    name: 'Diode & Resistor',
+                    badge: 'Clipping Element',
+                    color: '#38BDF8',
+                    explanation: 'A diode conducts only when the voltage across it passes its threshold, about 0.7 V for silicon. Once it conducts it holds the output at that level, so the top or bottom of the wave is cut off. The resistor limits the current through the diode.'
+                },
+                {
+                    name: 'DC Power Supply',
+                    badge: 'Bias / Clipping Level',
+                    color: '#34D399',
+                    explanation: 'In a biased clipper a DC voltage is added in series with the diode, so the wave is cut at the bias voltage plus the diode drop instead of at about 0.7 V. The supply here was set to 3.0 V.'
+                },
+                {
+                    name: 'Oscilloscope',
+                    badge: 'Measurement',
+                    color: '#A78BFA',
+                    explanation: 'Shows the waveforms live. With one probe on the input and one on the output, the original wave and the clipped wave can be compared and the clipping level read from the screen.'
+                },
+                {
+                    name: 'Breadboard & Probes',
+                    badge: 'Circuit Assembly',
+                    color: '#22D3EE',
+                    explanation: 'The components are plugged into a breadboard with jumper wires, so the circuit can be changed without soldering. Probes with crocodile clips connect the circuit to the oscilloscope and the instruments.'
+                },
+                {
+                    name: 'Positive, Negative & Biased Clippers',
+                    badge: 'Circuit Types',
+                    color: '#FB923C',
+                    explanation: 'A positive clipper cuts off the upper part of the wave and a negative clipper cuts off the lower part. A biased clipper adds a DC voltage to choose exactly where the cut happens.'
+                }
+            ],
+            outcomes: [
+                'Understood how a diode limits a signal to a chosen voltage level.',
+                'Learned how a bias voltage moves the clipping level up or down.',
+                'Practised using an oscilloscope, a function generator and a DC supply together.',
+                'Saw uses of clippers in wave shaping and in protecting circuits from voltage spikes.'
+            ],
+            specifications: [
+                { label: 'Circuit Type', value: 'Diode clipper on a breadboard' },
+                { label: 'Input Signal', value: 'Sine wave, 1 V peak to peak' },
+                { label: 'DC Supply', value: 'Set to 3.0 V, 0.10 A limit' },
+                { label: 'Instruments', value: 'Oscilloscope, function generator, DC power supply' }
+            ]
+        },
+
         /* ==================================================================
            PROJECT 2 HUB: opens a page with 5 items.
            To finish item 3, 4 or 5: change `ready: false` to `ready: true`,
@@ -1011,6 +1098,7 @@ document.addEventListener('DOMContentLoaded', () => {
             badge: 'PROJECT 02 · OPENED ELECTRICAL ITEMS',
             institution: 'Alliance University · Batch 2030',
             title: 'Teardown Lab: 5 Opened Electrical Items',
+            hubLabel: 'Project 2',
             tagline: 'Five electrical items opened up, photographed, labelled and explained. Pick an item below to see its photos, parts and how it works.',
             subItems: [
                 {
@@ -1621,8 +1709,13 @@ document.addEventListener('DOMContentLoaded', () => {
         if (item.subItems) {
             /* ---------- HUB VIEW (Project 2: list of 5 items) ---------- */
             const readyCount = item.subItems.filter(s => s.ready).length;
+            const totalSlots = item.total || item.subItems.length;
+            const allCards = item.subItems.slice();
+            for (let n = allCards.length + 1; n <= totalSlots; n++) {
+                allCards.push({ number: n, ready: false, title: 'Item ' + n, desc: 'Details coming soon.' });
+            }
 
-            const cardsHtml = item.subItems.map(s => {
+            const cardsHtml = allCards.map(s => {
                 if (s.ready) {
                     return `
                         <button onclick="openItemDetail('${s.id}', '${id}')"
@@ -1670,7 +1763,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     </p>
 
                     <div class="flex items-center gap-2 text-xs font-mono uppercase text-[#E5A93C] font-semibold pb-3 border-b border-[#1E2328]">
-                        <span>${readyCount} of ${item.subItems.length} items completed</span>
+                        <span>${readyCount} of ${totalSlots} items completed</span>
                     </div>
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -1819,9 +1912,11 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             // Footer buttons: "Back to Project 2" only when opened from the hub
+            const parentItem = parentId ? itemDetailsDatabase[parentId] : null;
+            const hubName = parentItem && parentItem.hubLabel ? parentItem.hubLabel : 'Project 2';
             const backToHubBtn = parentId ? `
                 <button onclick="openItemDetail('${parentId}')" class="px-5 py-2.5 rounded-lg border border-[#E5A93C]/50 text-[#E5A93C] font-mono text-xs font-bold uppercase tracking-wider hover:bg-[#E5A93C]/10 transition">
-                    ← Back to Project 2
+                    ← Back to ${hubName}
                 </button>
             ` : '';
 
