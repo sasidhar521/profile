@@ -435,7 +435,7 @@ document.addEventListener('DOMContentLoaded', () => {
     /* ==========================================================================
        9. DEEP DIVE DETAIL MODAL ENGINE & INTERACTIVE PHOTO GALLERY
        ========================================================================== */
-    const itemDetailsDatabase = {
+    const itemDetailsDatabase = window.itemDetailsDatabase = {
         /* ==================================================================
            PROJECT 1 HUB: sensor cards (22 slots, the rest show "Coming soon").
            To add a card later: add an entry to subItems (ready: true) and a
