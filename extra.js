@@ -164,4 +164,24 @@ document.addEventListener('DOMContentLoaded', () => {
         { id: 's-rain', number: 15, ready: true, title: 'Raindrop Sensor', desc: 'Detects water drops on a plate of exposed copper tracks.', image: encodeURI(P + 'rain_1.jpeg'), tag: '2 Photos' },
         { id: 's-level', number: 16, ready: true, title: 'Water Level Sensor', desc: 'Shows how high the water reaches using copper traces.', image: encodeURI(P + 'level_1.jpeg'), tag: '2 Photos' }
     ].forEach(c => { if (!hub.some(s => s.id === c.id)) hub.push(c); });
+    /* ---------- Microphone sensor (17) ---------- */
+    db['s-mic'] = { ...base,
+        badge: 'PROJECT 01 · SENSOR 17 · MICROPHONE SENSOR',
+        title: 'Microphone Sound Sensor Module',
+        tagline: 'A small microphone board that senses how loud the sound around it is, used for clap switches and noise alarms.',
+        images: [
+            ph('micro_1.jpeg', 'Microphone Sensor Test Setup', 'The microphone module wired to the Arduino UNO R4 Minima.'),
+            ph('micro_2.jpeg', 'Microphone Module Close-Up', 'The microphone, sensitivity knob and output pins on the board.'),
+            ph('micro_3.jpeg', 'Sound Triggers the Output', 'A loud sound near the module changes its output and the Arduino reacts.')],
+        objective: 'There was no pre-set problem statement. The aim was to see how sound can be turned into an electrical signal, as used in clap switches, noise alarms and voice-activated devices.',
+        sensorsExplained: [
+            { name: 'Microphone Element', badge: 'Sound to Signal', color: '#E5A93C', explanation: 'The small round microphone picks up air vibrations from sound and turns them into a tiny changing voltage. A louder sound gives a bigger change.' },
+            { name: 'Amplifier & Comparator', badge: 'Signal Conditioning', color: '#38BDF8', explanation: 'The chip on the board boosts the weak microphone signal and compares it with a level set by the blue potentiometer. Turning the knob changes how loud a sound must be to count.' },
+            { name: 'Analog & Digital Outputs', badge: 'AO and DO Pins', color: '#34D399', explanation: 'The analog pin (AO) follows the sound level, and the digital pin (DO) switches when the sound passes the set level. The Arduino reads them to switch an LED or buzzer.' }],
+        outcomes: ['Understood how a microphone turns sound into an electrical signal.', 'Learned to tune the sound threshold with the potentiometer.', 'Saw uses in clap switches, noise monitors and alarms. The module measures loudness, not recorded audio.'],
+        specifications: [
+            { label: 'Operating Voltage', value: '3.3V to 5V DC' }, { label: 'Outputs', value: 'Analog (AO) and Digital (DO)' },
+            { label: 'Threshold', value: 'Adjustable by potentiometer' }, { label: 'Sensing', value: 'Sound level (loudness)' }]
+    };
+    if (!hub.some(s => s.id === 's-mic')) hub.push({ id: 's-mic', number: 17, ready: true, title: 'Microphone Sensor', desc: 'Senses how loud the sound around it is.', image: encodeURI(P + 'micro_1.jpeg'), tag: '3 Photos' });
 });
