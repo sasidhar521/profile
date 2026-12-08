@@ -184,4 +184,44 @@ document.addEventListener('DOMContentLoaded', () => {
             { label: 'Threshold', value: 'Adjustable by potentiometer' }, { label: 'Sensing', value: 'Sound level (loudness)' }]
     };
     if (!hub.some(s => s.id === 's-mic')) hub.push({ id: 's-mic', number: 17, ready: true, title: 'Microphone Sensor', desc: 'Senses how loud the sound around it is.', image: encodeURI(P + 'micro_1.jpeg'), tag: '3 Photos' });
-});
+    /* ---------- LM393 photosensitive (18) and pressure sensor (19) ---------- */
+    db['s-light'] = { ...base,
+        badge: 'PROJECT 01 · SENSOR 18 · LM393 PHOTOSENSITIVE SENSOR',
+        title: 'LM393 Photosensitive (Light) Sensor Module',
+        tagline: 'A light-dependent resistor with an LM393 comparator that tells the Arduino whether it is bright or dark.',
+        images: [
+            { url: encodeURI(P + 'lm393_1.jpeg'), fallback: encodeURI(P + 'lm393_.jpeg'), title: 'Light Sensor Test Setup', caption: 'The LM393 photosensitive module wired to the Arduino UNO R4 Minima.' },
+            ph('lm393_2.jpeg', 'Light Sensor Close-Up', 'The light-dependent resistor, sensitivity knob and LM393 chip on the board.'),
+            ph('lm393_3.jpeg', 'Light Level Changes the Output', 'Covering or lighting the sensor changes its output and the Arduino reacts.')],
+        objective: 'There was no pre-set problem statement. The aim was to see how a circuit can tell light from dark, the idea used in automatic street lights and brightness control.',
+        sensorsExplained: [
+            { name: 'Light-Dependent Resistor (LDR)', badge: 'Light Sensing', color: '#E5A93C', explanation: 'The small wavy-patterned disc is a resistor whose value drops when more light falls on it. In the dark its resistance is very high, and in bright light it falls a lot.' },
+            { name: 'LM393 Comparator', badge: 'Threshold Decision', color: '#38BDF8', explanation: 'The LM393 chip compares the voltage from the light sensor with a level set by the blue potentiometer. When the light passes the set level, its output switches between HIGH and LOW.' },
+            { name: 'Digital Output & Indicator LED', badge: 'Logic Signal', color: '#34D399', explanation: 'The output pin gives a clean digital signal that the Arduino reads, and a small LED on the board shows the same state. The knob decides how bright it must be to switch.' }],
+        outcomes: ['Understood how light changes the resistance of an LDR.', 'Learned how a comparator turns a changing voltage into a clean on/off signal.', 'Saw uses in automatic lights, solar trackers and brightness control.'],
+        specifications: [
+            { label: 'Operating Voltage', value: '3.3V to 5V DC' }, { label: 'Output', value: 'Digital (HIGH / LOW)' },
+            { label: 'Threshold', value: 'Adjustable by potentiometer' }, { label: 'Sensing', value: 'Ambient light level' }]
+    };
+    db['s-pressure'] = { ...base,
+        badge: 'PROJECT 01 · SENSOR 19 · PRESSURE SENSOR',
+        title: 'Pressure Sensor',
+        tagline: 'A sensor whose electrical value changes with the pressure on it, so the Arduino can tell how hard it is pressed.',
+        images: [
+            ph('pressure_1.jpeg', 'Pressure Sensor Test Setup', 'The pressure sensor wired to the Arduino UNO R4 Minima.'),
+            ph('pressure_2.jpeg', 'Pressure Sensor Close-Up', 'Close view of the sensor pad and its connecting pins.'),
+            ph('pressure_3.jpeg', 'Pressing the Sensor', 'Pressing harder changes the reading on the Arduino.')],
+        objective: 'There was no pre-set problem statement. The aim was to see how pressure can be turned into an electrical signal, as used in touch-sensitive buttons, weighing devices and robot grippers.',
+        sensorsExplained: [
+            { name: 'Pressure-Sensitive Pad', badge: 'Force Sensing', color: '#E5A93C', explanation: 'The thin pad changes its electrical resistance when it is pressed. The harder the press, the lower the resistance becomes.' },
+            { name: 'Voltage Divider', badge: 'Signal Conversion', color: '#38BDF8', explanation: 'The sensor is joined with a fixed resistor, so the changing resistance becomes a changing voltage that the Arduino can measure on an analog pin.' },
+            { name: 'Analog Reading', badge: 'ADC Conversion', color: '#34D399', explanation: 'The Arduino converts the voltage into a number. A bigger number means more pressure, and the code can switch an LED or buzzer above a chosen value.' }],
+        outcomes: ['Understood how pressure changes an electrical value.', 'Learned to read a changing analog signal with Arduino.', 'Saw uses in touch pads, weighing devices and robot grippers.'],
+        specifications: [
+            { label: 'Operating Voltage', value: '3.3V to 5V DC' }, { label: 'Output', value: 'Analog voltage' },
+            { label: 'Sensing', value: 'Force / pressure on the pad' }, { label: 'Use', value: 'Relative pressure, not exact weight' }]
+    };
+    [
+        { id: 's-light', number: 18, ready: true, title: 'LM393 Light Sensor', desc: 'Tells light from dark using an LDR and a comparator.', image: encodeURI(P + 'lm393_2.jpeg'), tag: '3 Photos' },
+        { id: 's-pressure', number: 19, ready: true, title: 'Pressure Sensor', desc: 'Senses how hard it is pressed.', image: encodeURI(P + 'pressure_1.jpeg'), tag: '3 Photos' }
+    ].forEach(c => { if (!hub.some(s => s.id === c.id)) hub.push(c); });});
