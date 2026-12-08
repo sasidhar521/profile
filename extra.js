@@ -96,4 +96,72 @@ document.addEventListener('DOMContentLoaded', () => {
         clip.images.push(ph('clipper_2.jpeg', 'Clipper Circuit Output', 'Another view of the clipper circuit during testing.'));
         const c = hub.find(s => s.id === 's-clipper'); if (c) c.tag = '5 Photos';
     }
+
+    /* ---------- Exact file names for ultrasonic, soil moisture and hall ---------- */
+    const card = (id) => hub.find(x => x.id === id);
+    const setImg = (img, f) => { img.url = img.fallback = encodeURI(P + f); };
+
+    const us = db['s-ultrasonic'];
+    if (us) { setImg(us.images[0], 'ultrasonic.JPG.jpeg'); if (card('s-ultrasonic')) card('s-ultrasonic').image = encodeURI(P + 'ultrasonic.JPG.jpeg'); }
+
+    const soil = db['s-soil'];
+    if (soil) {
+        setImg(soil.images[0], 'soilmoisture.JPG.jpeg');
+        setImg(soil.images[1], 'soil moistture.JPG.jpeg');
+        if (card('s-soil')) card('s-soil').image = encodeURI(P + 'soilmoisture.JPG.jpeg');
+    }
+
+    const hall = db['s-hall'];
+    if (hall) {
+        setImg(hall.images[0], 'magnetuc hallineear.JPG.jpeg');
+        if (!hall.images.some(i => i.url.includes('hall_1'))) {
+            hall.images.push(
+                ph('hall_1.jpeg', 'Hall Sensor Test Setup', 'The Hall sensor module wired to the Arduino UNO R4 Minima.'),
+                ph('hall_2.jpeg', 'Hall Sensor Close-Up', 'Close view of the Hall element, sensitivity knob and wiring.'),
+                ph('hall_3.jpeg', 'Magnet Brought Near the Sensor', 'The module reacts when a magnet comes close.'));
+        }
+        const c = card('s-hall'); if (c) { c.image = encodeURI(P + 'magnetuc hallineear.JPG.jpeg'); c.tag = hall.images.length + ' Photos'; }
+    }
+
+    /* ---------- New sensors: raindrop (15) and water level (16) ---------- */
+    Object.assign(db, {
+        's-rain': { ...base,
+            badge: 'PROJECT 01 · SENSOR 15 · RAINDROP SENSOR',
+            title: 'Raindrop Sensor Module',
+            tagline: 'A plate with exposed copper tracks that senses water drops, the idea behind automatic windscreen wipers.',
+            images: [
+                ph('rain_1.jpeg', 'Raindrop Sensor Test Setup', 'The sensing plate and its control board connected to the Arduino UNO R4 Minima.'),
+                ph('rain_2.jpeg', 'Water Drops on the Sensing Plate', 'Drops on the plate change the reading and the module output.')],
+            objective: 'There was no pre-set problem statement. The aim was to see how rain or water can be detected electrically, as in automatic wipers and rain alarms.',
+            sensorsExplained: [
+                { name: 'Sensing Plate', badge: 'Resistance Sensing', color: '#38BDF8', explanation: 'The plate is covered with thin bare copper tracks. Dry, the tracks are not connected. A water drop bridges them, so electricity can flow and the resistance drops.' },
+                { name: 'Comparator Control Board', badge: 'Analog & Digital Output', color: '#E5A93C', explanation: 'The small board next to the plate gives an analog output (AO) that follows how wet the plate is, and a digital output (DO) that switches when the wetness passes a level set by the potentiometer.' },
+                { name: 'Arduino Response', badge: 'Application', color: '#34D399', explanation: 'The Arduino reads the sensor and can switch an LED or buzzer when rain is detected, like a simple rain alarm.' }],
+            outcomes: ['Understood how water on exposed tracks changes resistance.', 'Learned to use both the analog reading and the digital threshold output.', 'Saw uses in wipers, weather stations and smart windows.'],
+            specifications: [
+                { label: 'Operating Voltage', value: '3.3V to 5V DC' }, { label: 'Outputs', value: 'Analog (AO) and Digital (DO)' },
+                { label: 'Threshold', value: 'Adjustable by potentiometer' }, { label: 'Sensing', value: 'Water drops on the plate' }]
+        },
+        's-level': { ...base,
+            badge: 'PROJECT 01 · SENSOR 16 · WATER LEVEL SENSOR',
+            title: 'Water Level Sensor Module',
+            tagline: 'A board with parallel copper traces that shows how high the water reaches, used for tank and overflow monitoring.',
+            images: [
+                ph('level_1.jpeg', 'Water Level Sensor Test Setup', 'The sensor board wired to the Arduino UNO R4 Minima.'),
+                ph('level_2.jpeg', 'Sensor Dipped in Water', 'The reading changes as more of the board goes under water.')],
+            objective: 'There was no pre-set problem statement. The aim was to see how the height of water can be measured electrically, as in tank level indicators and flood alarms.',
+            sensorsExplained: [
+                { name: 'Parallel Copper Traces', badge: 'Conductive Sensing', color: '#E5A93C', explanation: 'The board has rows of exposed copper traces. Water connects them, and the more traces are under water, the lower the resistance between them.' },
+                { name: 'Analog Output', badge: 'Level Reading', color: '#38BDF8', explanation: 'The signal pin gives a voltage that rises as the water level rises. The Arduino reads it with its analog-to-digital converter and turns it into a level.' },
+                { name: 'Level Indication', badge: 'Application', color: '#34D399', explanation: 'The Arduino compares the reading with set limits to show low, medium or high, or to switch a buzzer or pump.' }],
+            outcomes: ['Understood how water level can be turned into a voltage.', 'Learned to read an analog sensor and map the value to a level.', 'Learned to keep the connector dry, because the exposed traces corrode over time.'],
+            specifications: [
+                { label: 'Operating Voltage', value: '3.3V to 5V DC' }, { label: 'Output', value: 'Analog voltage' },
+                { label: 'Sensing', value: 'Water height across the traces' }, { label: 'Pins', value: 'VCC, GND, Signal' }]
+        }
+    });
+    [
+        { id: 's-rain', number: 15, ready: true, title: 'Raindrop Sensor', desc: 'Detects water drops on a plate of exposed copper tracks.', image: encodeURI(P + 'rain_1.jpeg'), tag: '2 Photos' },
+        { id: 's-level', number: 16, ready: true, title: 'Water Level Sensor', desc: 'Shows how high the water reaches using copper traces.', image: encodeURI(P + 'level_1.jpeg'), tag: '2 Photos' }
+    ].forEach(c => { if (!hub.some(s => s.id === c.id)) hub.push(c); });
 });
